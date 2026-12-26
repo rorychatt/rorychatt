@@ -81,14 +81,6 @@ def calendar(contrib):
     return days, yearly
 
 
-def repo_stars(full):
-    r = gh(["api", f"repos/{full}", "--jq", ".stargazers_count"])
-    try:
-        return int(r.stdout.strip())
-    except ValueError:
-        return None
-
-
 def collect_facts(prior, private_ok):
     """Numbers the CV, README and portfolio quote. Keeps prior values when a call can't see them."""
     facts = dict(prior)
@@ -121,22 +113,39 @@ def collect_facts(prior, private_ok):
     return facts
 
 
-def fresh_commits(fulls):
-    """Your commit count on the default branch of each repo this token can see."""
+def project_stats(fulls):
+    """Fetch stars and default-branch commits together in bounded GraphQL requests."""
     uid = graphql('query{ user(login:"%s"){ id } }' % USER)["user"]["id"]
-    parts = []
-    for i, full in enumerate(fulls):
-        owner, name = full.split("/", 1)
-        parts.append('r%d: repository(owner:"%s", name:"%s"){ defaultBranchRef{ target{ ... on Commit{ '
-                     'mine: history(author:{id:$uid}){ totalCount } } } } }' % (i, owner, name))
-    d = graphql("query($uid:ID!){ %s }" % "\n".join(parts), uid=uid)
     out = {}
-    for i, full in enumerate(fulls):
-        try:
-            out[full] = d[f"r{i}"]["defaultBranchRef"]["target"]["mine"]["totalCount"]
-        except (TypeError, KeyError):
-            pass  # not visible to this token: keep the previous number
+    for start in range(0, len(fulls), 20):
+        batch = fulls[start:start + 20]
+        parts = []
+        for i, full in enumerate(batch):
+            owner, name = full.split("/", 1)
+            parts.append('r%d: repository(owner:"%s", name:"%s"){ stargazerCount defaultBranchRef{ '
+                         'target{ ... on Commit{ mine: history(author:{id:$uid}){ totalCount } } } } }'
+                         % (i, owner, name))
+        result = graphql("query($uid:ID!){ %s }" % "\n".join(parts), uid=uid)
+        for i, full in enumerate(batch):
+            repo = result.get(f"r{i}")
+            if repo:
+                stats = out[full] = {"stars": repo["stargazerCount"]}
+                branch = repo.get("defaultBranchRef")
+                if branch and (branch.get("target") or {}).get("mine"):
+                    stats["commits"] = branch["target"]["mine"]["totalCount"]
     return out
+
+
+def curated_projects(curated, fallback, light=False):
+    live = project_stats([p["full"] for p in curated])
+    projects = []
+    for p in curated:
+        stats = live.get(p["full"], {})
+        previous = fallback.get(p["full"], 0)
+        commits = stats.get("commits", previous)
+        projects.append(dict(p, stars=stats.get("stars", p["stars"]),
+                             commits=max(previous, commits) if light else commits))
+    return projects
 
 
 def load_existing():
@@ -154,14 +163,6 @@ def write(data):
     DATA.write_bytes(("window.GH = " + json.dumps(data, separators=(",", ":")) + "\n").encode("utf-8"))
 
 
-def curated_with_live_stars(curated):
-    out = []
-    for p in curated:
-        stars = repo_stars(p["full"])
-        out.append(dict(p, stars=p["stars"] if stars is None else stars))
-    return out
-
-
 def main_light():
     data = load_existing()
     contrib = {y: fetch(y, LIGHT_QUERY) for y in range(START_YEAR, datetime.date.fromisoformat(TODAY).year + 1)}
@@ -170,16 +171,8 @@ def main_light():
     data["facts"] = collect_facts(data.get("facts", {}), private_ok=False)
 
     curated = json.loads((ROOT / "scripts" / "projects.json").read_text())
-    live = {p["full"]: p for p in curated_with_live_stars(curated)}
-    old = {p["full"]: p for p in data["projects"]}
-    fresh = fresh_commits([p["full"] for p in curated])
-    projects = []
-    for p in curated:
-        cur = dict(live[p["full"]])
-        before = old.get(p["full"], {}).get("commits", 0)
-        cur["commits"] = max(before, fresh.get(p["full"], 0))  # never shrink on a partial view
-        projects.append(cur)
-    data["projects"] = projects
+    previous = {p["full"]: p["commits"] for p in data["projects"]}
+    data["projects"] = curated_projects(curated, previous, light=True)
     data["totals"] = dict(data["totals"], contributions=sum(days.values()), generated=TODAY)
     write(data)
     print(f"light refresh: {len(days)} days, {sum(days.values()):,} contributions, stars and facts updated")
@@ -209,9 +202,7 @@ def main_full():
     curated = json.loads((ROOT / "scripts" / "projects.json").read_text())
     # Default-branch commit counts, the same measure the CV and README quote. Contribution-based
     # totals are the fallback for repos the token cannot read directly.
-    fresh = fresh_commits([p["full"] for p in curated])
-    projects = [dict(p, commits=fresh.get(p["full"], tot.get(p["full"], 0)))
-                for p in curated_with_live_stars(curated)]
+    projects = curated_projects(curated, tot)
 
     timeline = [
         {"full": n, "commits": c, "lang": meta[n]["lang"] or "",

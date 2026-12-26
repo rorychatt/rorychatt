@@ -1,20 +1,19 @@
 # Mikael Rinne
 
-> Full-stack software engineer based in Stockholm, Sweden. 1st Founding Engineer at Ivy
-> (a .NET AI startup) and Founder & CEO of SpaceCorps Technology OÜ. Works primarily in
-> C#/.NET, TypeScript/React and Rust, with a research background in machine learning,
-> chemistry and physics. GitHub handle: rorychatt.
+> Mikael Rinne is the founder and CEO of SpaceCorps Technology AB and a software engineer
+> based in Stockholm, Sweden. He works in Rust, C# and TypeScript. He was the first founding
+> engineer at Ivy. GitHub handle: rorychatt.
 
 Canonical page: https://rorychatt.github.io/rorychatt/
 Contact: mikael@spacecorpstechnology.com
 
 ## Summary
 
-- **Current role:** 1st Founding Engineer at Ivy (2025 – now, Stockholm). Owns the codebase,
-  product engineering, AI modelling and project planning; leads the development team.
-  Ivy is raising a $5M seed round.
-- **Company founded:** SpaceCorps Technology OÜ (2023 – now). Open-source 3D MMO RPG that runs
-  in the browser; team of six; coming 2027.
+- **Current role:** Founder and CEO of SpaceCorps Technology AB (2026 to present, Sweden).
+  Builds obop, the Space3d game engine, SpaceCorps 2027 and open-source developer tools.
+  Started the original SpaceCorps browser game in 2023 and recruited a team of six.
+- **Ivy Interactive (2025–2026):** First founding engineer. Led product engineering,
+  contributed to Ivy Framework and led development of Ivy Tendril and its TypeScript and Rust rewrite.
 - **Previous:** Solutions Architect / Senior Full-stack Engineer at Scania (2024–2025);
   Full-stack Software Engineer at Nixor EE AS (2023–2024); Full-stack Software Engineer &
   Researcher at University of Tartu Institute of Technology (2022–2023); private tutor in
@@ -26,7 +25,7 @@ Contact: mikael@spacecorpstechnology.com
   science focus.
 - **Languages:** English (native), Estonian (fluent), Russian (fluent).
 - **Git history:** 50,000+ GitHub contributions since January 2023 across public, private and
-  organisation repositories. Primary languages by commit volume: C#, TypeScript, Rust.
+  organisation repositories. Primary languages by commit volume: Rust, TypeScript, C#.
 
 ## Technical focus
 
@@ -52,7 +51,7 @@ Contact: mikael@spacecorpstechnology.com
 - [CV, two pages (PDF)](https://rorychatt.github.io/rorychatt/cv/Mikael-Rinne-CV.pdf): the
   concise CV. HTML version: https://rorychatt.github.io/rorychatt/cv/
 - [Portfolio (single page)](https://rorychatt.github.io/rorychatt/): full CV, ranked projects,
-  three-year contribution heatmap, reverse-chronological repository timeline, experience,
+  contribution heatmap since 2023, reverse-chronological repository timeline, experience,
   education and toolkit. Content is server-served static HTML; the project, heatmap and
   timeline sections are rendered client-side from `assets/data.js`.
 - [Source repository](https://github.com/rorychatt/rorychatt): the site itself, plus
@@ -60,49 +59,96 @@ Contact: mikael@spacecorpstechnology.com
 
 ## Notable projects
 
-- [Ivy Framework](https://github.com/Ivy-Interactive/Ivy-Framework) (C#, 441★): framework for
-  building internal tools with LLM code generation; front-end and back-end in one C# codebase.
-- [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) (C#, 209★): developer tool for
-  an agentic era, where agents write most of the code.
-- [SpaceCorps 2](https://github.com/rorychatt/SpaceCorps2) (TypeScript): WebGL 3D MMO RPG,
-  client and server.
-- [GETELEC](https://github.com/AndKyr/GETELEC): thermal-field emission calculation tool behind
-  the IVNC 2023 paper.
-- [open-apple-models](https://github.com/SpaceCorps/open-apple-models) (Swift, MIT, 2026): tool
-  calling for Apple's on-device Foundation Models (iOS, iPadOS, macOS, visionOS 27). NPC dialogue,
-  AI decisions and content generation for games; Swift package, `oam` CLI, OpenAI-compatible
-  server, and a JSON-RPC protocol over stdio or a C ABI for game engines. Pre-release, no tagged
-  release yet. Docs:
-  https://spacecorps.github.io/open-apple-models/
-- [open-android-models](https://github.com/SpaceCorps/open-android-models) (Kotlin, MIT, 2026):
-  the Android sibling on Gemini Nano via the ML Kit GenAI Prompt API, speaking the same JSON-RPC
-  protocol over JNI. Pre-release: tested on the JVM and against a proxy model, not yet on a
-  Gemini Nano device.
-- [DiskLens](https://github.com/SpaceCorps/DiskLens) (Rust, MIT, 2026): high-speed native disk space
-  visualizer and file explorer with real-time percentage fill gauges (terminal CLI + desktop GUI).
-- [open-browser](https://github.com/SpaceCorps/open-browser) (Rust, MIT, 2026): agentic browser
-  automation platform combining a native Rust service, web interface, and CLI commands.
-- [open-agents](https://github.com/SpaceCorps/open-agents) (Rust, MIT, 2026): CLI-first autonomous
-  coding agent runner with multi-step tool execution and self-learning project memory.
-- [open-apply](https://github.com/SpaceCorps/open-apply) (Rust, MIT, 2026): CLI for running a job
-  search with an AI agent. Finds postings in public feeds, prepares materials per job, records every
-  application and tracks employer replies; YAML or JSON output and stable exit codes. Pre-release
-  (v0.1.0, binaries for macOS, Linux and Windows). Docs: https://spacecorps.github.io/open-apply/
-- [obop](https://github.com/SpaceCorps/obop) (Rust) — An open-source business platform where sales, inventory and accounting share one data model. Built with Rust and Vite+.
-- [Space3d](https://github.com/SpaceCorps/Space3d) (Rust) — The Rust game engine behind SpaceCorps 2027. It uses wgpu to render the same game on desktop, mobile and the web.
-- [SpaceCorps 2027](https://github.com/SpaceCorps/play) (Rust) — A free multiplayer space game. Choose a corporation, customise your ship and join a clan to fight for a place on the leaderboard.
-- [SpaceCorps Storybook](https://github.com/SpaceCorps/storybook) (TypeScript) — A shared React design system for SpaceCorps products, with charts, diagrams, form controls and navigation components.
+- [Most Active Devs](https://github.com/SpaceCorps/mostactivedevs) (Rust) — A GitHub leaderboard by country and region. It shows total commits alongside estimates of human activity and features shipped. https://mostactivedevs.com/
+- [obop](https://github.com/SpaceCorps/obop) (Rust) — An open-source business platform where sales, inventory and accounting share one data model. Built with Rust and Vite+. https://obop.dev/
+- [Space3d](https://github.com/SpaceCorps/Space3d) (Rust) — The Rust game engine behind SpaceCorps 2027. It uses wgpu to render the same game on desktop, mobile and the web. https://space3d.dev/
+- [SpaceCorps 2027](https://github.com/SpaceCorps/play) (Rust) — A free multiplayer space game. Choose a corporation, customise your ship and join a clan to fight for a place on the leaderboard. https://play.spacecorps.tech/
 - [Open Accounting Sweden](https://github.com/SpaceCorps/open-accounting-sweden) (Rust) — Self-hosted bookkeeping for Swedish companies. The pre-alpha pairs a double-entry ledger with a receipt archive and SIE 4 export.
-- [Most Active Devs](https://github.com/SpaceCorps/mostactivedevs) (Rust) — A GitHub leaderboard by country and region. It shows total commits alongside estimates of human activity and features shipped.
+- [SpaceCorps Storybook](https://github.com/SpaceCorps/storybook) (TypeScript) — A shared React design system for SpaceCorps products, with charts, diagrams, form controls and navigation components. https://storybook.spacecorps.tech/
 - [RustTaskManager](https://github.com/SpaceCorps/RustTaskManager) (Rust) — A native task manager for Windows, macOS and Linux. Pick a moment in the last hour to see which processes were using CPU and memory.
-- [Sliplane CLI](https://github.com/SpaceCorps/Sliplane-Cli) (Rust) — A Rust command-line client for deploying containers and managing PostgreSQL databases, S3 storage and servers on Sliplane.
+- [Swindle](https://github.com/SpaceCorps/swindle-releases) (macOS) — A pixel-art trading game for Mac. Vendors use Apple’s on-device models to haggle and remember earlier conversations.
+- [Rutsa](https://github.com/SpaceCorps/rutsa) (TypeScript) — A React Native mileage log for Android and iOS. The prototype stores encrypted trips on the phone and reuses obop’s trip and UI packages.
 - [open-certify](https://github.com/SpaceCorps/open-certify) (Rust) — A self-hosted Rust service for issuing signed Open Badges 3.0 credentials for courses and training programmes.
 - [rux](https://github.com/SpaceCorps/rux) (Rust) — A Rust toolchain manager that shares Cargo build output across Git worktrees and can clear the least recently used builds.
+- [Sliplane CLI](https://github.com/SpaceCorps/Sliplane-Cli) (Rust) — A Rust command-line client for deploying containers and managing PostgreSQL databases, S3 storage and servers on Sliplane.
+- [Ivy Framework](https://github.com/Ivy-Interactive/Ivy-Framework) (C#) — A full-stack C# framework for building internal tools. Developers can write the UI and backend in one codebase or generate an app from a prompt.
+- [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) (C#) — A development environment where coding agents work in parallel in separate Git worktrees. Developers can review and merge their changes in the same app.
+- [Ivy Tendril V2](https://github.com/Ivy-Interactive/Ivy-Tendril-V2) (TypeScript) — A rewrite of Tendril in TypeScript and Rust, with the desktop apps, shared packages and native code in one repository.
+- [SpaceCorps 2](https://github.com/rorychatt/SpaceCorps2) (TypeScript) — WebGL-based 3D MMO RPG that runs in the browser — client and server. The project that became a company.
+- [SpaceCorps Front](https://github.com/SpaceCorps/SpaceCorps-Front) (TypeScript) — The production front-end for SpaceCorps — three.js/WebGL rendering, real-time multiplayer state, and the full game client shell.
+- [GrowthHack](https://github.com/SpaceCorps/GrowthHack) (TypeScript) — Growth and distribution tooling built at SpaceCorps — 424 commits in three months.
+- [Rusty Framework](https://github.com/Ivy-Interactive/Rusty-Framework) (Rust) — Build full-stack web applications in pure Rust — a direct port of Ivy-Framework to a systems language.
+- [RustMC Server](https://github.com/rorychatt/rustmc-server) (Rust) — A multi-threaded Minecraft server written in Rust with Paper plugin compatibility.
+- [Ivy Examples](https://github.com/Ivy-Interactive/Ivy-Examples) (C#) — Community-created full-stack C# application demos built on Ivy-Framework.
+- [Ivy Command Center](https://github.com/rorychatt/Ivy-Command-Center) (C#) — Permission-based access control for Ivy apps.
+- [timup.pro](https://github.com/DFlats/timup.pro) (C#) — Production .NET web platform shipped with a team during the SALT full-stack programme.
+- [KeepIn](https://github.com/rorychatt/KeepIn) (C#) — Inventory, messaging and handling system for e-commerce businesses, with 3D storage visualisation.
+- [GETELEC](https://github.com/AndKyr/GETELEC) (Fortran) — General Tool for Electron Emission Calculations — computing emission current and Nottingham-effect heat, used in collaboration with CERN.
+- [open-android-models](https://github.com/SpaceCorps/open-android-models) (Kotlin) — The Android sibling on Gemini Nano via ML Kit's GenAI Prompt API. Same concepts and same JSON-RPC protocol, so a game engine can inject either backend per platform.
+- [open-apple-models](https://github.com/SpaceCorps/open-apple-models) (Swift) — Real tool calling for Apple's on-device Foundation Models: NPC dialogue, AI decisions and content generation for games on iOS, iPadOS, macOS and visionOS 27, with no API keys or server costs.
+- [open-apply](https://github.com/SpaceCorps/open-apply) (Rust) — CLI for running a job search with an AI agent: finds postings in public feeds, prepares materials per job, records every application and tracks employer replies. YAML or JSON output, stable exit codes, SQLite, MIT.
+- [DiskLens](https://github.com/SpaceCorps/DiskLens) (Rust) — High-performance native disk space visualizer and file explorer in Rust. Dual-mode terminal CLI and desktop GUI with real-time percentage fill gauges.
+- [Space3d-Molecular](https://github.com/SpaceCorps/Space3d-Molecular) (Rust) — Molecular dynamics and electron-emission physics on Space3d: public API documentation, input formats, and interactive 3D WebGPU molecule viewer (molviewer).
+- [open-agents](https://github.com/SpaceCorps/open-agents) (Rust) — CLI-first autonomous coding agent runner: dynamic LLM provider selection, multi-step tool execution, and self-learning project memory across development sessions.
+- [open-browser](https://github.com/SpaceCorps/open-browser) (Rust) — Agentic browser automation platform: Rust backend daemon, desktop app, and web UI that fans out open-agents to drive browser workflows. Every action is backed by a CLI command.
+- [SpaceCorps 2027 News](https://github.com/SpaceCorps/news) (Text) — The in-game news feed for SpaceCorps 2027. The game server reads new posts and screenshots from this repository.
+- [SpaceCorps 2027 Media](https://github.com/SpaceCorps/promo-media) (JavaScript) — Release videos, artwork and RSS feeds used to publish SpaceCorps 2027 updates.
+- [SpaceCorps Website](https://github.com/SpaceCorps/spacecorps.github.io) (HTML) — The company website, product documentation links and engineering blog at spacecorps.tech. https://spacecorps.tech/
+- [open-glass](https://github.com/SpaceCorps/open-glass) (Rust) — A React library that uses WebGPU for refraction and other glass effects.
+- [gitpub](https://github.com/rorychatt/gitpub) (Rust) — A Git hosting platform with a CLI and integrated deployment to Sliplane.
+- [AIOS](https://github.com/rorychatt/AIOS) (Rust) — An experimental operating system interface built around AI agents.
+- [Gitduh Frontend](https://github.com/rorychatt/gitduh-frontend) (TypeScript) — A React and Vite frontend with internationalisation through i18next.
+- [BookNotFound](https://github.com/rorychatt/BookNotFound) (TypeScript) — A Markdown editor with AI-assisted writing tools.
+- [KeepIn API](https://github.com/rorychatt/keepin-api) (C#) — The ASP.NET Core API behind KeepIn’s inventory, messaging and warehouse tools.
+- [Brainwares](https://github.com/SpaceCorps/brainwares) (Rust) — A local Markdown memory store for coding agents that flags notes when the source files they reference change.
+- [sc-agent](https://github.com/SpaceCorps/sc-agent) (TypeScript) — A self-hosted Slack and Discord bot that runs Claude Code in a shared workspace and indexes local memory.
+- [Web Demo Generator](https://github.com/SpaceCorps/web-demo-generator) (TypeScript) — An archived tool for recording browser interactions and turning UI changes into H.264 release videos.
+- [Gilect](https://github.com/SpaceCorps/gilect) (TypeScript) — An archived React component library that synchronises a WebGL overlay with HTML elements to render glass effects.
+- [Ivy Business Platform](https://github.com/SpaceCorps/ivy-one-business-one-platform) (C#) — An early business management platform built on Ivy and .NET.
+- [Tendril Factory Talk](https://github.com/SpaceCorps/tendril-factory-talk) (HTML) — My talk on the engineering lessons behind the development of Ivy Tendril.
+- [open-trading](https://github.com/SpaceCorps/open-trading) (C#) — An archived .NET project for algorithmic trading and portfolio simulation.
+- [openHosting](https://github.com/SpaceCorps/openHosting) (C#) — An archived cloud hosting and infrastructure management dashboard.
+- [Ivy QR Code Generator](https://github.com/SpaceCorps/ivy-qr-code-generator) (C#) — An archived Ivy application for generating QR codes.
+- [Dog Shelter UA](https://github.com/SpaceCorps/dog-shelter-ua) (TypeScript) — An archived adoption portal and shelter management application.
+- [Ivy.NativeJsonDiff](https://github.com/Ivy-Interactive/Ivy.NativeJsonDiff) (Rust) — A Rust library with C# bindings for computing JSON patches that update reactive interfaces.
+- [Ivy.Docs.Compiler](https://github.com/Ivy-Interactive/Ivy.Docs.Compiler) (Rust) — A documentation compiler that transforms Markdown syntax trees for the Ivy developer site.
+- [Rustino](https://github.com/Ivy-Interactive/Rustino) (Rust) — A native webview host for desktop applications built with .NET.
+- [Ivy Templates](https://github.com/Ivy-Interactive/Ivy-Templates) (C#) — Starter applications for full-stack C# development with Ivy.
+- [Ivy Design System](https://github.com/Ivy-Interactive/Ivy-Design-System) (TypeScript) — Shared UI components, design tokens and layouts for Ivy applications.
+- [Ivy NuGet Stats](https://github.com/Ivy-Interactive/Ivy-Nuget-Stats) (C#) — A dashboard for exploring package downloads, releases and version trends.
+- [Ivy Developer Portal](https://github.com/Ivy-Interactive/ivy-interactive.github.io) (HTML) — A public directory of Ivy projects and developer resources.
+- [Ivy Open Raise](https://github.com/Ivy-Interactive/Ivy-Open-Raise) (C#) — An Ivy application for fundraising. I updated the .NET runtime and framework dependencies.
+- [Toroid Wireframe Clouds](https://github.com/Ivy-Interactive/toroid-wireframe-clouds) (TypeScript) — A wireframe visualisation built in TypeScript.
+- [Nx Full-Stack Starter](https://github.com/Ivy-Interactive/nx-fullstack-starter) (TypeScript) — A React and Fastify starter with SQLite and an Ivy Tendril test harness.
+- [PR Cost Calculator](https://github.com/Ivy-Interactive/Pr-Cost-Calculator) (TypeScript) — A tool for estimating the cost of automated pull requests and tracking model usage.
+- [edit-counter](https://github.com/Ivy-Interactive/edit-counter) (Rust) — A tool for counting source code edits when evaluating AI coding systems.
+- [Cloudflare CLI](https://github.com/SpaceCorps/Cloudflare-Cli) (Rust) — Command-line access to Cloudflare v4 API (DNS records, zone management, cache purging, page rules).
+- [Storage CLI](https://github.com/SpaceCorps/Storage-Cli) (Rust) — High-throughput CLI for uploading files/directories to Azure Blob Storage with automated zip compression and SAS token generation.
+- [Exa CLI](https://github.com/SpaceCorps/Exa-Cli) (Rust) — Command-line access to Exa AI neural search, semantic similarities, and raw web content extraction.
+- [Firecrawl CLI](https://github.com/SpaceCorps/Firecrawl-Cli) (Rust) — Command-line access to Firecrawl web scraping, JS rendering, structured markdown extraction, and site crawling.
+- [Tic CLI](https://github.com/SpaceCorps/Tic-Cli) (Rust) — Swedish business registry (TIC) search for company financials, vehicle records, debtor data, and bankruptcy tracking.
+- [Namecheap CLI](https://github.com/SpaceCorps/namecheap-cli) (Rust) — Fast, ergonomic CLI for Namecheap domain availability, contact management, DNS records, and account administration.
+- [Spaceship CLI](https://github.com/SpaceCorps/Spaceship-Cli) (Rust) — Command-line access to the Spaceship registrar, DNS management, and hosting APIs.
+- [Loopia CLI](https://github.com/SpaceCorps/Loopia-Cli) (Rust) — Command-line access to the Loopia XML-RPC API (Nordic domains, subdomains, and DNS record sets).
+- [Reddit CLI](https://github.com/SpaceCorps/Reddit-Cli) (Rust) — Scrape and search Reddit communities, posts, and nested comments via Apify actors.
+- [Twitter CLI](https://github.com/SpaceCorps/Twitter-Cli) (Rust) — Search and scrape Twitter / X tweets, profiles, and conversation threads via Apify actors.
+- [LinkedIn CLI](https://github.com/SpaceCorps/Linkedin-Cli) (Rust) — Fetch LinkedIn profiles and extract company/personal post feeds via Apify actors.
+- [YouTube CLI](https://github.com/SpaceCorps/Youtube-Cli) (Rust) — Scrape YouTube video metadata, search results, channel playlists, and video transcripts.
+- [TikTok CLI](https://github.com/SpaceCorps/TikTok-Cli) (Rust) — Scrape TikTok creator profiles, videos, trending hashtags, and music metadata.
+- [Product Hunt CLI](https://github.com/SpaceCorps/Producthunt-Cli) (Rust) — Search and scrape Product Hunt product launches, maker details, topics, and upvotes.
+- [Stack Overflow CLI](https://github.com/SpaceCorps/Stackoverflow-Cli) (Rust) — Search Stack Overflow questions, parse accepted answers, and extract tag metadata.
+- [Claude Sessions CLI](https://github.com/SpaceCorps/Claude-Sessions-Cli) (Rust) — Instant transfer and recovery of Claude desktop Code-tab sessions across accounts and organizations without cloud telemetry.
+- [Bugsink CLI](https://github.com/SpaceCorps/Bugsink-Cli) (Rust) — Command-line access to the Bugsink self-hosted error tracking platform (events, triage, project stats).
+- [HeyReach CLI](https://github.com/SpaceCorps/Heyreach-Cli) (Rust) — Command-line access to HeyReach LinkedIn outbound lead generation and campaign automation.
+- [Gmail CLI](https://github.com/SpaceCorps/Gmail-Cli) (Rust) — CLI & agent interface for Gmail mailbox search, thread reading, attachment extraction, and draft dispatch.
+- [Notify CLI](https://github.com/SpaceCorps/Notify-Cli) (Rust) — Multi-channel notification CLI routing messages across Slack webhooks, SMTP email, system alerts, and message boxes.
+- [GitHub Issue Importer](https://github.com/SpaceCorps/Github-Issue-Importer) (Rust) — Archived CLI for importing issues and labels from YAML and JSON files.
+- [Samsung Art Mode CLI](https://github.com/SpaceCorps/Samsung-Artmode-Cli) (Rust) — Local network controller for Samsung The Frame TV Art Mode (artwork upload, matte filters, brightness, and slideshows).
 
 ## Links
 
 - [GitHub](https://github.com/rorychatt)
 - [LinkedIn](https://www.linkedin.com/in/mikael-rinne/)
 - [Ivy](https://ivy.app)
-- [SpaceCorps Technology](https://spacecorpstechnology.com)
+- [SpaceCorps Technology AB](https://spacecorps.tech/)
 - [IVNC 2023 paper (DOI)](https://doi.org/10.1109/IVNC57695.2023.10188950)

@@ -1,30 +1,144 @@
 [
   {
-    "full": "Ivy-Interactive/Ivy-Framework",
-    "name": "Ivy Framework",
-    "lang": "C#",
-    "desc": "The ultimate framework for building internal tools with LLM code generation \u2014 front-end and back-end unified into a single C# codebase.",
-    "role": "Founding engineer and top contributor. Own the core codebase, product engineering and the AI code-generation model that turns prompts into working C# apps.",
-    "url": "https://github.com/Ivy-Interactive/Ivy-Framework",
-    "stars": 441,
-    "period": "2025 \u2013 now"
+    "full": "SpaceCorps/mostactivedevs",
+    "name": "Most Active Devs",
+    "lang": "Rust",
+    "desc": "A GitHub leaderboard by country and region. It shows total commits alongside estimates of human activity and features shipped.",
+    "role": "I built the site with the SpaceCorps design system and added a review process for commits flagged as automated.",
+    "url": "https://github.com/SpaceCorps/mostactivedevs",
+    "stars": 0,
+    "period": "2026",
+    "site": "https://mostactivedevs.com/"
   },
   {
     "full": "SpaceCorps/obop",
     "name": "obop",
     "lang": "Rust",
     "desc": "An open-source business platform where sales, inventory and accounting share one data model. Built with Rust and Vite+.",
-    "role": "I worked on how orders turn into invoices, how payments match bank records and which actions an AI agent can take without approval.",
+    "role": "I connected sales orders to invoices, matched payments to bank records and built approval controls for AI agents.",
     "url": "https://github.com/SpaceCorps/obop",
     "stars": 4,
+    "period": "2026",
+    "site": "https://obop.dev/"
+  },
+  {
+    "full": "SpaceCorps/Space3d",
+    "name": "Space3d",
+    "lang": "Rust",
+    "desc": "The Rust game engine behind SpaceCorps 2027. It uses wgpu to render the same game on desktop, mobile and the web.",
+    "role": "I built the engine in Rust, brought a C# sample game to Android and automated gameplay tests on an emulator.",
+    "url": "https://github.com/SpaceCorps/Space3d",
+    "stars": 2,
+    "period": "2026",
+    "site": "https://space3d.dev/"
+  },
+  {
+    "full": "SpaceCorps/play",
+    "name": "SpaceCorps 2027",
+    "lang": "Rust",
+    "desc": "A free multiplayer space game. Choose a corporation, customise your ship and join a clan to fight for a place on the leaderboard.",
+    "role": "I built the release pipeline and download site, from packaging desktop builds to publishing checksums and patch notes.",
+    "url": "https://github.com/SpaceCorps/play",
+    "stars": 3,
+    "period": "2026",
+    "site": "https://play.spacecorps.tech/"
+  },
+  {
+    "full": "SpaceCorps/open-accounting-sweden",
+    "name": "Open Accounting Sweden",
+    "lang": "Rust",
+    "desc": "Self-hosted bookkeeping for Swedish companies. The pre-alpha pairs a double-entry ledger with a receipt archive and SIE 4 export.",
+    "role": "I added credit invoices to the Rust CLI and built printable A4 invoices with Swedish and English layouts.",
+    "url": "https://github.com/SpaceCorps/open-accounting-sweden",
+    "stars": 0,
     "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/storybook",
+    "name": "SpaceCorps Storybook",
+    "lang": "TypeScript",
+    "desc": "A shared React design system for SpaceCorps products, with charts, diagrams, form controls and navigation components.",
+    "role": "I worked on keyboard and touch interactions, drawer animations and right-to-left layouts, with visual tests for component states.",
+    "url": "https://github.com/SpaceCorps/storybook",
+    "stars": 0,
+    "period": "2026",
+    "site": "https://storybook.spacecorps.tech/"
+  },
+  {
+    "full": "SpaceCorps/RustTaskManager",
+    "name": "RustTaskManager",
+    "lang": "Rust",
+    "desc": "A native task manager for Windows, macOS and Linux. Pick a moment in the last hour to see which processes were using CPU and memory.",
+    "role": "I built the desktop app and CLI, including process trees, per-core charts and a view that connects open ports to processes.",
+    "url": "https://github.com/SpaceCorps/RustTaskManager",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/swindle-releases",
+    "name": "Swindle",
+    "lang": "macOS",
+    "desc": "A pixel-art trading game for Mac. Vendors use Apple\u2019s on-device models to haggle and remember earlier conversations.",
+    "url": "https://github.com/SpaceCorps/swindle-releases",
+    "stars": 0,
+    "period": "2026",
+    "role": "The release repository distributes the game for Apple silicon."
+  },
+  {
+    "full": "SpaceCorps/rutsa",
+    "name": "Rutsa",
+    "lang": "TypeScript",
+    "desc": "A React Native mileage log for Android and iOS. The prototype stores encrypted trips on the phone and reuses obop\u2019s trip and UI packages.",
+    "url": "https://github.com/SpaceCorps/rutsa",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/open-certify",
+    "name": "open-certify",
+    "lang": "Rust",
+    "desc": "A self-hosted Rust service for issuing signed Open Badges 3.0 credentials for courses and training programmes.",
+    "role": "I built the certificate issuer, public verification pages and a shortcut for adding credentials to LinkedIn.",
+    "url": "https://github.com/SpaceCorps/open-certify",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/rux",
+    "name": "rux",
+    "lang": "Rust",
+    "desc": "A Rust toolchain manager that shares Cargo build output across Git worktrees and can clear the least recently used builds.",
+    "role": "I built the installer and shared build store, then exposed diagnostics to coding agents through JSON and MCP.",
+    "url": "https://github.com/SpaceCorps/rux",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Sliplane-Cli",
+    "name": "Sliplane CLI",
+    "lang": "Rust",
+    "desc": "A Rust command-line client for deploying containers and managing PostgreSQL databases, S3 storage and servers on Sliplane.",
+    "role": "I added SSH tunnels, database queries and autoscaling controls, and tested the client against mock services and PostgreSQL.",
+    "url": "https://github.com/SpaceCorps/Sliplane-Cli",
+    "stars": 1,
+    "period": "2026"
+  },
+  {
+    "full": "Ivy-Interactive/Ivy-Framework",
+    "name": "Ivy Framework",
+    "lang": "C#",
+    "desc": "A full-stack C# framework for building internal tools. Developers can write the UI and backend in one codebase or generate an app from a prompt.",
+    "role": "As Ivy\u2019s first founding engineer, I led product engineering and worked on the model that generated C# apps.",
+    "url": "https://github.com/Ivy-Interactive/Ivy-Framework",
+    "stars": 441,
+    "period": "2025 \u2013 2026"
   },
   {
     "full": "Ivy-Interactive/Ivy-Tendril",
     "name": "Ivy Tendril",
     "lang": "C#",
-    "desc": "What replaces your IDE in an agentic era \u2014 a developer tool built for when agents write 99% of the code and your job is knowing what good looks like.",
-    "role": "Lead engineer since the first commit in April 2026: design, implementation and the agent orchestration layer.",
+    "desc": "A development environment where coding agents work in parallel in separate Git worktrees. Developers can review and merge their changes in the same app.",
+    "role": "I led development from the first commit in April 2026 and built the agent orchestration layer.",
     "url": "https://github.com/Ivy-Interactive/Ivy-Tendril",
     "stars": 209,
     "period": "2026"
@@ -33,20 +147,10 @@
     "full": "Ivy-Interactive/Ivy-Tendril-V2",
     "name": "Ivy Tendril V2",
     "lang": "TypeScript",
-    "desc": "Work-in-progress upgrade of Tendril: a TypeScript and Rust monorepo of apps, packages, crates and promptwares. The repo is temporary and will be removed once the work lands in Ivy-Tendril.",
-    "role": "Lead engineer of the rewrite.",
+    "desc": "A rewrite of Tendril in TypeScript and Rust, with the desktop apps, shared packages and native code in one repository.",
+    "role": "I led the rewrite and worked across the TypeScript and Rust codebases.",
     "url": "https://github.com/Ivy-Interactive/Ivy-Tendril-V2",
     "stars": 1,
-    "period": "2026"
-  },
-  {
-    "full": "SpaceCorps/Space3d",
-    "name": "Space3d",
-    "lang": "Rust",
-    "desc": "The Rust game engine behind SpaceCorps 2027. It uses wgpu to render the same game on desktop, mobile and the web.",
-    "role": "I brought a C# sample game to Android, packaged the engine with the app and made CI play it on an emulator.",
-    "url": "https://github.com/SpaceCorps/Space3d",
-    "stars": 2,
     "period": "2026"
   },
   {
@@ -54,7 +158,7 @@
     "name": "SpaceCorps 2",
     "lang": "TypeScript",
     "desc": "WebGL-based 3D MMO RPG that runs in the browser \u2014 client and server. The project that became a company.",
-    "role": "Founder & CEO. Spotted the gap for an open-source browser MMO, built the prototype solo, then recruited and led an international team of six.",
+    "role": "I built the WebGL prototype, then recruited and led an international team of six designers and developers.",
     "url": "https://github.com/rorychatt/SpaceCorps2",
     "stars": 1,
     "period": "2023 \u2013 2024"
@@ -64,7 +168,7 @@
     "name": "SpaceCorps Front",
     "lang": "TypeScript",
     "desc": "The production front-end for SpaceCorps \u2014 three.js/WebGL rendering, real-time multiplayer state, and the full game client shell.",
-    "role": "Architected the rendering and networking layers, and ran the team delivering toward the 2027 launch.",
+    "role": "I designed the rendering and networking layers and led development of the browser client.",
     "url": "https://github.com/SpaceCorps/SpaceCorps-Front",
     "stars": 1,
     "period": "2024 \u2013 2025"
@@ -104,7 +208,7 @@
     "name": "Ivy Examples",
     "lang": "C#",
     "desc": "Community-created full-stack C# application demos built on Ivy-Framework.",
-    "role": "Curate and author the reference applications that show developers what the framework can do.",
+    "role": "I wrote and curated reference apps that show how to build with Ivy Framework.",
     "url": "https://github.com/Ivy-Interactive/Ivy-Examples",
     "stars": 12,
     "period": "2025 \u2013 2026"
@@ -130,16 +234,6 @@
     "period": "2024"
   },
   {
-    "full": "SpaceCorps/play",
-    "name": "SpaceCorps 2027",
-    "lang": "Rust",
-    "desc": "A free multiplayer space game. Choose a corporation, customise your ship and join a clan to fight for a place on the leaderboard.",
-    "role": "I built the release pipeline and download site, from packaging desktop builds to publishing checksums and patch notes.",
-    "url": "https://github.com/SpaceCorps/play",
-    "stars": 3,
-    "period": "2026"
-  },
-  {
     "full": "rorychatt/KeepIn",
     "name": "KeepIn",
     "lang": "C#",
@@ -158,36 +252,6 @@
     "url": "https://github.com/AndKyr/GETELEC",
     "stars": 9,
     "period": "2022 \u2013 2023"
-  },
-  {
-    "full": "SpaceCorps/storybook",
-    "name": "SpaceCorps Storybook",
-    "lang": "TypeScript",
-    "desc": "A shared React design system for SpaceCorps products, with charts, diagrams, form controls and navigation components.",
-    "role": "I worked on keyboard and touch interactions, drawer animations and right-to-left layouts, with visual tests for component states.",
-    "url": "https://github.com/SpaceCorps/storybook",
-    "stars": 0,
-    "period": "2026"
-  },
-  {
-    "full": "SpaceCorps/open-accounting-sweden",
-    "name": "Open Accounting Sweden",
-    "lang": "Rust",
-    "desc": "Self-hosted bookkeeping for Swedish companies. The pre-alpha pairs a double-entry ledger with a receipt archive and SIE 4 export.",
-    "role": "I added credit invoices to the Rust CLI and built printable A4 invoices with Swedish and English layouts.",
-    "url": "https://github.com/SpaceCorps/open-accounting-sweden",
-    "stars": 0,
-    "period": "2026"
-  },
-  {
-    "full": "SpaceCorps/Sliplane-Cli",
-    "name": "Sliplane CLI",
-    "lang": "Rust",
-    "desc": "A Rust command-line client for deploying containers and managing PostgreSQL databases, S3 storage and servers on Sliplane.",
-    "role": "I added SSH tunnels, database queries and autoscaling controls, and tested the client against mock services and PostgreSQL.",
-    "url": "https://github.com/SpaceCorps/Sliplane-Cli",
-    "stars": 1,
-    "period": "2026"
   },
   {
     "full": "SpaceCorps/open-android-models",
@@ -220,36 +284,6 @@
     "period": "2026"
   },
   {
-    "full": "SpaceCorps/mostactivedevs",
-    "name": "Most Active Devs",
-    "lang": "Rust",
-    "desc": "A GitHub leaderboard by country and region. It shows total commits alongside estimates of human activity and features shipped.",
-    "role": "I built the site with our React components and added a way to request a review when the model flags commits as automated.",
-    "url": "https://github.com/SpaceCorps/mostactivedevs",
-    "stars": 0,
-    "period": "2026"
-  },
-  {
-    "full": "SpaceCorps/open-certify",
-    "name": "open-certify",
-    "lang": "Rust",
-    "desc": "A self-hosted Rust service for issuing signed Open Badges 3.0 credentials for courses and training programmes.",
-    "role": "I built the certificate issuer, public verification pages and a shortcut for adding credentials to LinkedIn.",
-    "url": "https://github.com/SpaceCorps/open-certify",
-    "stars": 0,
-    "period": "2026"
-  },
-  {
-    "full": "SpaceCorps/RustTaskManager",
-    "name": "RustTaskManager",
-    "lang": "Rust",
-    "desc": "A native task manager for Windows, macOS and Linux. Pick a moment in the last hour to see which processes were using CPU and memory.",
-    "role": "I built the desktop app and CLI, including process trees, per-core charts and a view that connects open ports to processes.",
-    "url": "https://github.com/SpaceCorps/RustTaskManager",
-    "stars": 0,
-    "period": "2026"
-  },
-  {
     "full": "SpaceCorps/DiskLens",
     "name": "DiskLens",
     "lang": "Rust",
@@ -270,16 +304,6 @@
     "period": "2026"
   },
   {
-    "full": "SpaceCorps/rux",
-    "name": "rux",
-    "lang": "Rust",
-    "desc": "A Rust toolchain manager that shares Cargo build output across Git worktrees and can clear the least recently used builds.",
-    "role": "I built the installer and shared build store, then exposed diagnostics to coding agents through JSON and MCP.",
-    "url": "https://github.com/SpaceCorps/rux",
-    "stars": 0,
-    "period": "2026"
-  },
-  {
     "full": "SpaceCorps/open-agents",
     "name": "open-agents",
     "lang": "Rust",
@@ -296,6 +320,493 @@
     "desc": "Agentic browser automation platform: Rust backend daemon, desktop app, and web UI that fans out open-agents to drive browser workflows. Every action is backed by a CLI command.",
     "role": "Architected the multi-agent browser runner combining native Rust service infrastructure, Playwright session steering, and token-efficient DOM serialization.",
     "url": "https://github.com/SpaceCorps/open-browser",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/news",
+    "name": "SpaceCorps 2027 News",
+    "lang": "Text",
+    "desc": "The in-game news feed for SpaceCorps 2027. The game server reads new posts and screenshots from this repository.",
+    "url": "https://github.com/SpaceCorps/news",
+    "stars": 0,
+    "period": "2026",
+    "role": "I wrote and published release notes for the dashboard."
+  },
+  {
+    "full": "SpaceCorps/promo-media",
+    "name": "SpaceCorps 2027 Media",
+    "lang": "JavaScript",
+    "desc": "Release videos, artwork and RSS feeds used to publish SpaceCorps 2027 updates.",
+    "url": "https://github.com/SpaceCorps/promo-media",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/spacecorps.github.io",
+    "name": "SpaceCorps Website",
+    "lang": "HTML",
+    "desc": "The company website, product documentation links and engineering blog at spacecorps.tech.",
+    "url": "https://github.com/SpaceCorps/spacecorps.github.io",
+    "stars": 0,
+    "period": "2026",
+    "role": "I worked on the publishing workflow and product updates.",
+    "site": "https://spacecorps.tech/"
+  },
+  {
+    "full": "SpaceCorps/open-glass",
+    "name": "open-glass",
+    "lang": "Rust",
+    "desc": "A React library that uses WebGPU for refraction and other glass effects.",
+    "url": "https://github.com/SpaceCorps/open-glass",
+    "stars": 0,
+    "period": "2026",
+    "role": "I worked on rendering at the device\u2019s native pixel density."
+  },
+  {
+    "full": "rorychatt/gitpub",
+    "name": "gitpub",
+    "lang": "Rust",
+    "desc": "A Git hosting platform with a CLI and integrated deployment to Sliplane.",
+    "url": "https://github.com/rorychatt/gitpub",
+    "stars": 0,
+    "period": "2026",
+    "role": "I worked on registration and database persistence tests. The project is archived."
+  },
+  {
+    "full": "rorychatt/AIOS",
+    "name": "AIOS",
+    "lang": "Rust",
+    "desc": "An experimental operating system interface built around AI agents.",
+    "url": "https://github.com/rorychatt/AIOS",
+    "stars": 0,
+    "period": "2026",
+    "role": "I worked on the dashboard, chat interface and agent loop."
+  },
+  {
+    "full": "rorychatt/gitduh-frontend",
+    "name": "Gitduh Frontend",
+    "lang": "TypeScript",
+    "desc": "A React and Vite frontend with internationalisation through i18next.",
+    "url": "https://github.com/rorychatt/gitduh-frontend",
+    "stars": 0,
+    "period": "2026",
+    "role": "I worked on localisation and component props."
+  },
+  {
+    "full": "rorychatt/BookNotFound",
+    "name": "BookNotFound",
+    "lang": "TypeScript",
+    "desc": "A Markdown editor with AI-assisted writing tools.",
+    "url": "https://github.com/rorychatt/BookNotFound",
+    "stars": 0,
+    "period": "2025"
+  },
+  {
+    "full": "rorychatt/keepin-api",
+    "name": "KeepIn API",
+    "lang": "C#",
+    "desc": "The ASP.NET Core API behind KeepIn\u2019s inventory, messaging and warehouse tools.",
+    "url": "https://github.com/rorychatt/keepin-api",
+    "stars": 0,
+    "period": "2024"
+  },
+  {
+    "full": "SpaceCorps/brainwares",
+    "name": "Brainwares",
+    "lang": "Rust",
+    "desc": "A local Markdown memory store for coding agents that flags notes when the source files they reference change.",
+    "url": "https://github.com/SpaceCorps/brainwares",
+    "stars": 0,
+    "period": "2026",
+    "role": "I worked on the graph view, file navigation and stale references."
+  },
+  {
+    "full": "SpaceCorps/sc-agent",
+    "name": "sc-agent",
+    "lang": "TypeScript",
+    "desc": "A self-hosted Slack and Discord bot that runs Claude Code in a shared workspace and indexes local memory.",
+    "url": "https://github.com/SpaceCorps/sc-agent",
+    "stars": 0,
+    "period": "2026",
+    "role": "I built the CLI and chat integrations."
+  },
+  {
+    "full": "SpaceCorps/web-demo-generator",
+    "name": "Web Demo Generator",
+    "lang": "TypeScript",
+    "desc": "An archived tool for recording browser interactions and turning UI changes into H.264 release videos.",
+    "url": "https://github.com/SpaceCorps/web-demo-generator",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/gilect",
+    "name": "Gilect",
+    "lang": "TypeScript",
+    "desc": "An archived React component library that synchronises a WebGL overlay with HTML elements to render glass effects.",
+    "url": "https://github.com/SpaceCorps/gilect",
+    "stars": 0,
+    "period": "2025 \u2013 2026",
+    "role": "I added controls for distortion and tint."
+  },
+  {
+    "full": "SpaceCorps/ivy-one-business-one-platform",
+    "name": "Ivy Business Platform",
+    "lang": "C#",
+    "desc": "An early business management platform built on Ivy and .NET.",
+    "url": "https://github.com/SpaceCorps/ivy-one-business-one-platform",
+    "stars": 0,
+    "period": "2025 \u2013 2026"
+  },
+  {
+    "full": "SpaceCorps/tendril-factory-talk",
+    "name": "Tendril Factory Talk",
+    "lang": "HTML",
+    "desc": "My talk on the engineering lessons behind the development of Ivy Tendril.",
+    "url": "https://github.com/SpaceCorps/tendril-factory-talk",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/open-trading",
+    "name": "open-trading",
+    "lang": "C#",
+    "desc": "An archived .NET project for algorithmic trading and portfolio simulation.",
+    "url": "https://github.com/SpaceCorps/open-trading",
+    "stars": 0,
+    "period": "2025 \u2013 2026"
+  },
+  {
+    "full": "SpaceCorps/openHosting",
+    "name": "openHosting",
+    "lang": "C#",
+    "desc": "An archived cloud hosting and infrastructure management dashboard.",
+    "url": "https://github.com/SpaceCorps/openHosting",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/ivy-qr-code-generator",
+    "name": "Ivy QR Code Generator",
+    "lang": "C#",
+    "desc": "An archived Ivy application for generating QR codes.",
+    "url": "https://github.com/SpaceCorps/ivy-qr-code-generator",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/dog-shelter-ua",
+    "name": "Dog Shelter UA",
+    "lang": "TypeScript",
+    "desc": "An archived adoption portal and shelter management application.",
+    "url": "https://github.com/SpaceCorps/dog-shelter-ua",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "Ivy-Interactive/Ivy.NativeJsonDiff",
+    "name": "Ivy.NativeJsonDiff",
+    "lang": "Rust",
+    "desc": "A Rust library with C# bindings for computing JSON patches that update reactive interfaces.",
+    "url": "https://github.com/Ivy-Interactive/Ivy.NativeJsonDiff",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "Ivy-Interactive/Ivy.Docs.Compiler",
+    "name": "Ivy.Docs.Compiler",
+    "lang": "Rust",
+    "desc": "A documentation compiler that transforms Markdown syntax trees for the Ivy developer site.",
+    "url": "https://github.com/Ivy-Interactive/Ivy.Docs.Compiler",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "Ivy-Interactive/Rustino",
+    "name": "Rustino",
+    "lang": "Rust",
+    "desc": "A native webview host for desktop applications built with .NET.",
+    "url": "https://github.com/Ivy-Interactive/Rustino",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "Ivy-Interactive/Ivy-Templates",
+    "name": "Ivy Templates",
+    "lang": "C#",
+    "desc": "Starter applications for full-stack C# development with Ivy.",
+    "url": "https://github.com/Ivy-Interactive/Ivy-Templates",
+    "stars": 0,
+    "period": "2025 \u2013 2026"
+  },
+  {
+    "full": "Ivy-Interactive/Ivy-Design-System",
+    "name": "Ivy Design System",
+    "lang": "TypeScript",
+    "desc": "Shared UI components, design tokens and layouts for Ivy applications.",
+    "url": "https://github.com/Ivy-Interactive/Ivy-Design-System",
+    "stars": 0,
+    "period": "2025 \u2013 2026"
+  },
+  {
+    "full": "Ivy-Interactive/Ivy-Nuget-Stats",
+    "name": "Ivy NuGet Stats",
+    "lang": "C#",
+    "desc": "A dashboard for exploring package downloads, releases and version trends.",
+    "url": "https://github.com/Ivy-Interactive/Ivy-Nuget-Stats",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "Ivy-Interactive/ivy-interactive.github.io",
+    "name": "Ivy Developer Portal",
+    "lang": "HTML",
+    "desc": "A public directory of Ivy projects and developer resources.",
+    "url": "https://github.com/Ivy-Interactive/ivy-interactive.github.io",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "Ivy-Interactive/Ivy-Open-Raise",
+    "name": "Ivy Open Raise",
+    "lang": "C#",
+    "desc": "An Ivy application for fundraising. I updated the .NET runtime and framework dependencies.",
+    "url": "https://github.com/Ivy-Interactive/Ivy-Open-Raise",
+    "stars": 0,
+    "period": "2025 \u2013 2026"
+  },
+  {
+    "full": "Ivy-Interactive/toroid-wireframe-clouds",
+    "name": "Toroid Wireframe Clouds",
+    "lang": "TypeScript",
+    "desc": "A wireframe visualisation built in TypeScript.",
+    "url": "https://github.com/Ivy-Interactive/toroid-wireframe-clouds",
+    "stars": 0,
+    "period": "2025 \u2013 2026"
+  },
+  {
+    "full": "Ivy-Interactive/nx-fullstack-starter",
+    "name": "Nx Full-Stack Starter",
+    "lang": "TypeScript",
+    "desc": "A React and Fastify starter with SQLite and an Ivy Tendril test harness.",
+    "url": "https://github.com/Ivy-Interactive/nx-fullstack-starter",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "Ivy-Interactive/Pr-Cost-Calculator",
+    "name": "PR Cost Calculator",
+    "lang": "TypeScript",
+    "desc": "A tool for estimating the cost of automated pull requests and tracking model usage.",
+    "url": "https://github.com/Ivy-Interactive/Pr-Cost-Calculator",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "Ivy-Interactive/edit-counter",
+    "name": "edit-counter",
+    "lang": "Rust",
+    "desc": "A tool for counting source code edits when evaluating AI coding systems.",
+    "url": "https://github.com/Ivy-Interactive/edit-counter",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Cloudflare-Cli",
+    "name": "Cloudflare CLI",
+    "lang": "Rust",
+    "desc": "Command-line access to Cloudflare v4 API (DNS records, zone management, cache purging, page rules).",
+    "url": "https://github.com/SpaceCorps/Cloudflare-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Storage-Cli",
+    "name": "Storage CLI",
+    "lang": "Rust",
+    "desc": "High-throughput CLI for uploading files/directories to Azure Blob Storage with automated zip compression and SAS token generation.",
+    "url": "https://github.com/SpaceCorps/Storage-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Exa-Cli",
+    "name": "Exa CLI",
+    "lang": "Rust",
+    "desc": "Command-line access to Exa AI neural search, semantic similarities, and raw web content extraction.",
+    "url": "https://github.com/SpaceCorps/Exa-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Firecrawl-Cli",
+    "name": "Firecrawl CLI",
+    "lang": "Rust",
+    "desc": "Command-line access to Firecrawl web scraping, JS rendering, structured markdown extraction, and site crawling.",
+    "url": "https://github.com/SpaceCorps/Firecrawl-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Tic-Cli",
+    "name": "Tic CLI",
+    "lang": "Rust",
+    "desc": "Swedish business registry (TIC) search for company financials, vehicle records, debtor data, and bankruptcy tracking.",
+    "url": "https://github.com/SpaceCorps/Tic-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/namecheap-cli",
+    "name": "Namecheap CLI",
+    "lang": "Rust",
+    "desc": "Fast, ergonomic CLI for Namecheap domain availability, contact management, DNS records, and account administration.",
+    "url": "https://github.com/SpaceCorps/namecheap-cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Spaceship-Cli",
+    "name": "Spaceship CLI",
+    "lang": "Rust",
+    "desc": "Command-line access to the Spaceship registrar, DNS management, and hosting APIs.",
+    "url": "https://github.com/SpaceCorps/Spaceship-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Loopia-Cli",
+    "name": "Loopia CLI",
+    "lang": "Rust",
+    "desc": "Command-line access to the Loopia XML-RPC API (Nordic domains, subdomains, and DNS record sets).",
+    "url": "https://github.com/SpaceCorps/Loopia-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Reddit-Cli",
+    "name": "Reddit CLI",
+    "lang": "Rust",
+    "desc": "Scrape and search Reddit communities, posts, and nested comments via Apify actors.",
+    "url": "https://github.com/SpaceCorps/Reddit-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Twitter-Cli",
+    "name": "Twitter CLI",
+    "lang": "Rust",
+    "desc": "Search and scrape Twitter / X tweets, profiles, and conversation threads via Apify actors.",
+    "url": "https://github.com/SpaceCorps/Twitter-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Linkedin-Cli",
+    "name": "LinkedIn CLI",
+    "lang": "Rust",
+    "desc": "Fetch LinkedIn profiles and extract company/personal post feeds via Apify actors.",
+    "url": "https://github.com/SpaceCorps/Linkedin-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Youtube-Cli",
+    "name": "YouTube CLI",
+    "lang": "Rust",
+    "desc": "Scrape YouTube video metadata, search results, channel playlists, and video transcripts.",
+    "url": "https://github.com/SpaceCorps/Youtube-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/TikTok-Cli",
+    "name": "TikTok CLI",
+    "lang": "Rust",
+    "desc": "Scrape TikTok creator profiles, videos, trending hashtags, and music metadata.",
+    "url": "https://github.com/SpaceCorps/TikTok-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Producthunt-Cli",
+    "name": "Product Hunt CLI",
+    "lang": "Rust",
+    "desc": "Search and scrape Product Hunt product launches, maker details, topics, and upvotes.",
+    "url": "https://github.com/SpaceCorps/Producthunt-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Stackoverflow-Cli",
+    "name": "Stack Overflow CLI",
+    "lang": "Rust",
+    "desc": "Search Stack Overflow questions, parse accepted answers, and extract tag metadata.",
+    "url": "https://github.com/SpaceCorps/Stackoverflow-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Claude-Sessions-Cli",
+    "name": "Claude Sessions CLI",
+    "lang": "Rust",
+    "desc": "Instant transfer and recovery of Claude desktop Code-tab sessions across accounts and organizations without cloud telemetry.",
+    "url": "https://github.com/SpaceCorps/Claude-Sessions-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Bugsink-Cli",
+    "name": "Bugsink CLI",
+    "lang": "Rust",
+    "desc": "Command-line access to the Bugsink self-hosted error tracking platform (events, triage, project stats).",
+    "url": "https://github.com/SpaceCorps/Bugsink-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Heyreach-Cli",
+    "name": "HeyReach CLI",
+    "lang": "Rust",
+    "desc": "Command-line access to HeyReach LinkedIn outbound lead generation and campaign automation.",
+    "url": "https://github.com/SpaceCorps/Heyreach-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Gmail-Cli",
+    "name": "Gmail CLI",
+    "lang": "Rust",
+    "desc": "CLI & agent interface for Gmail mailbox search, thread reading, attachment extraction, and draft dispatch.",
+    "url": "https://github.com/SpaceCorps/Gmail-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Notify-Cli",
+    "name": "Notify CLI",
+    "lang": "Rust",
+    "desc": "Multi-channel notification CLI routing messages across Slack webhooks, SMTP email, system alerts, and message boxes.",
+    "url": "https://github.com/SpaceCorps/Notify-Cli",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Github-Issue-Importer",
+    "name": "GitHub Issue Importer",
+    "lang": "Rust",
+    "desc": "Archived CLI for importing issues and labels from YAML and JSON files.",
+    "url": "https://github.com/SpaceCorps/Github-Issue-Importer",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Samsung-Artmode-Cli",
+    "name": "Samsung Art Mode CLI",
+    "lang": "Rust",
+    "desc": "Local network controller for Samsung The Frame TV Art Mode (artwork upload, matte filters, brightness, and slideshows).",
+    "url": "https://github.com/SpaceCorps/Samsung-Artmode-Cli",
     "stars": 0,
     "period": "2026"
   }
