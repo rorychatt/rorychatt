@@ -30,10 +30,11 @@ LANG_COLOR = {
 }
 MILESTONES = {
     "2022": ["Joined University of Tartu Institute of Technology as engineer &amp; researcher"],
-    "2023": ["Founded SpaceCorps Technology OÜ", "First-author paper at IEEE IVNC 2023",
+    "2023": ["Built the first SpaceCorps prototype", "First-author paper at IEEE IVNC 2023",
              "Joined Nixor EE AS"],
     "2024": ["Completed SALT full-stack C# programme", "Joined Scania as Solutions Architect"],
-    "2025": ["Became 1st Founding Engineer at Ivy"],
+    "2025": ["Joined Ivy as its first founding engineer"],
+    "2026": ["Founded SpaceCorps Technology AB"],
 }
 
 
@@ -58,7 +59,7 @@ def stats_html(gh):
         (sum(p["commits"] for p in gh["projects"]), "Commits in top projects"),
         (gh["totals"]["repos"], "Repositories touched"),
         (sum(p["stars"] for p in gh["projects"]), "Stars on shipped work"),
-        (3, "Years of history shown"),
+        (len(gh["yearly"]), "Calendar years shown"),
     ]
     return "\n".join(
         f'      <div class="stat"><b data-to="{n}">{n:,}</b><span>{e(label)}</span></div>'
@@ -69,14 +70,18 @@ def projects_html(gh):
     out = []
     for i, p in enumerate(gh["projects"], 1):
         stars = f'<span class="pill star">★ {p["stars"]}</span>' if p["stars"] else ""
+        site = (f' · <a href="{e(p["site"])}" target="_blank" rel="noopener">Website ↗</a>'
+                if p.get("site") else "")
+        role = f'        <p class="role">{e(p["role"])}</p>\n' if p.get("role") else ""
+        unit = "commit" if p["commits"] == 1 else "commits"
         out.append(
             f'      <article class="proj reveal">\n'
             f'        <div class="proj-top"><span class="rank">{i:02d}</span>\n'
             f'        <h3><a href="{e(p["url"])}" target="_blank" rel="noopener">{e(p["name"])}</a></h3></div>\n'
-            f'        <div class="slug">{e(p["full"])}</div>\n'
+            f'        <div class="slug">{e(p["full"])}{site}</div>\n'
             f'        <p class="desc">{e(p["desc"])}</p>\n'
-            f'        <p class="role">{e(p["role"])}</p>\n'
-            f'        <div class="proj-meta"><span class="pill commits">{p["commits"]:,} commits</span>'
+            f'{role}'
+            f'        <div class="proj-meta"><span class="pill commits">{p["commits"]:,} {unit}</span>'
             f'{stars}<span class="pill lang" style="--d:{lc(p["lang"])}">{e(p["lang"])}</span>'
             f'<span class="pill">{e(p["period"])}</span></div>\n'
             f'      </article>')
@@ -173,6 +178,7 @@ def fact_values(gh):
     d = datetime.date.fromisoformat(gh["totals"]["generated"])
     f["generated_long"] = f"{d.day} {d.strftime('%B %Y')}"
     f["contrib_floor"] = gh["totals"]["contributions"] // 1000 * 1000
+    f["active_days"] = sum(count > 0 for count in last_year_counts(gh).values())
     return f
 
 
@@ -216,15 +222,18 @@ def fill_facts(src, values):
     return FACT.sub(sub, src)
 
 
-def activity_html(gh):
-    """GitHub-style contribution graph for the last 365 days, as inline SVG."""
+def last_year_counts(gh):
     end = datetime.date.fromisoformat(gh["totals"]["generated"])
     start = end - datetime.timedelta(days=364)
-    grid_start = start - datetime.timedelta(days=(start.weekday() + 1) % 7)  # Sunday on or before
-    counts = {}
-    for i in range(365):
-        d = start + datetime.timedelta(days=i)
-        counts[d] = gh["days"].get(d.isoformat(), 0)
+    return {d: gh["days"].get(d.isoformat(), 0)
+            for d in (start + datetime.timedelta(days=i) for i in range(365))}
+
+
+def activity_html(gh):
+    """GitHub-style contribution graph for the last 365 days, as inline SVG."""
+    counts = last_year_counts(gh)
+    start, end = min(counts), max(counts)
+    grid_start = start - datetime.timedelta(days=(start.weekday() + 1) % 7)
 
     nz = sorted(c for c in counts.values() if c)
     q = [nz[len(nz) // 4], nz[len(nz) // 2], nz[(3 * len(nz)) // 4]] if nz else [1, 2, 3]

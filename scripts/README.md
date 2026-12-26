@@ -15,6 +15,12 @@ build-data.py  ->  assets/data.js  ->  prerender.py  ->  index.html, README.md, 
 - `cv/build-pdf.mjs` prints `cv/index.html` to PDF with a local Chrome or Edge. The CV ships its
   own font (`cv/fonts`, Source Sans 3, SIL OFL) so every machine renders the same pages.
 
+The order of `scripts/projects.json` is the order of the portfolio grid. Each item links to
+a public repository. Optional `site` and `role` fields add a live site and a description of
+the contribution. When adding a project, keep the same repository URL in the README
+directory, `llms.txt` and the CV’s linked project list. Run `python scripts/check-projects.py`
+after rendering to catch missing entries.
+
 Run it by hand:
 
 ```bash

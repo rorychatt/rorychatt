@@ -32,7 +32,7 @@
     [GH.projects.reduce(function (s, p) { return s + p.commits; }, 0), 'Commits in top projects'],
     [GH.totals.repos, 'Repositories touched'],
     [GH.projects.reduce(function (s, p) { return s + p.stars; }, 0), 'Stars on shipped work'],
-    [3, 'Years of history shown']
+    [Object.keys(GH.yearly).length, 'Calendar years shown']
   ];
   var statsEl = document.getElementById('stats');
   // index.html ships these pre-rendered (scripts/prerender.py) so the page reads
@@ -67,11 +67,12 @@
     c.innerHTML =
       '<div class="proj-top"><span class="rank">' + String(i + 1).padStart(2, '0') + '</span>' +
       '<h3><a href="' + p.url + '" target="_blank" rel="noopener">' + esc(p.name) + '</a></h3></div>' +
-      '<div class="slug">' + esc(p.full) + '</div>' +
+      '<div class="slug">' + esc(p.full) +
+        (p.site ? ' · <a href="' + esc(p.site) + '" target="_blank" rel="noopener">Website ↗</a>' : '') + '</div>' +
       '<p class="desc">' + esc(p.desc) + '</p>' +
-      '<p class="role">' + esc(p.role) + '</p>' +
+      (p.role ? '<p class="role">' + esc(p.role) + '</p>' : '') +
       '<div class="proj-meta">' +
-        '<span class="pill commits">' + num(p.commits) + ' commits</span>' +
+        '<span class="pill commits">' + num(p.commits) + (p.commits === 1 ? ' commit' : ' commits') + '</span>' +
         stars +
         '<span class="pill lang" style="--d:' + lc(p.lang) + '">' + esc(p.lang) + '</span>' +
         '<span class="pill">' + esc(p.period) + '</span>' +
@@ -149,9 +150,10 @@
   /* ---------- chronological timeline ---------- */
   var MILESTONES = {
     '2022': ['Joined University of Tartu Institute of Technology as engineer &amp; researcher'],
-    '2023': ['Founded SpaceCorps Technology OÜ', 'First-author paper at IEEE IVNC 2023', 'Joined Nixor EE AS'],
+    '2023': ['Built the first SpaceCorps prototype', 'First-author paper at IEEE IVNC 2023', 'Joined Nixor EE AS'],
     '2024': ['Completed SALT full-stack C# programme', 'Joined Scania as Solutions Architect'],
-    '2025': ['Became 1st Founding Engineer at Ivy']
+    '2025': ['Joined Ivy as its first founding engineer'],
+    '2026': ['Founded SpaceCorps Technology AB']
   };
 
   var tlEl = document.getElementById('timeline-list');
