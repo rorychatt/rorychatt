@@ -35,7 +35,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=40906acc27">
+<link rel="stylesheet" href="assets/style.css?v=55a8d1ff92">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -99,7 +99,7 @@
       "@id": "https://spacecorpstechnology.com/#org",
       "name": "SpaceCorps Technology O\u00dc",
       "url": "https://spacecorpstechnology.com",
-      "description": "Developer of the Space3d game engine, SpaceCorps 2027 and the obop business platform."
+      "description": "Studio building an open-source 3D MMO RPG that runs in the browser."
     },
     {
       "@type": "ScholarlyArticle",
@@ -145,23 +145,22 @@
 <header class="hero" id="top">
   <div class="wrap">
     <div class="eyebrow">Stockholm · Estonia · Remote</div>
-    <h1>Mikael Rinne<br><span class="grad">Full-stack &amp; systems engineer</span></h1>
+    <h1>Mikael Rinne —<br><span class="grad">builder</span>,<br>who ships.</h1>
     <p class="tagline">
-      I’m the first founding engineer at <a href="https://ivy.app" target="_blank" rel="noopener">Ivy</a> and founder &amp; CEO of
-      <a href="https://spacecorpstechnology.com" target="_blank" rel="noopener">SpaceCorps</a>.
-      My latest work in Rust spans <a href="https://obop.dev/" target="_blank" rel="noopener">obop</a>, a business platform,
-      and <a href="https://space3d.dev/" target="_blank" rel="noopener">Space3d</a>, the engine behind our multiplayer space game.
+      <strong>1st Founding Engineer at <a href="https://ivy.app" target="_blank" rel="noopener">Ivy</a></strong>, building the framework that unifies C# front-end and
+      back-end for LLM code generation. <strong>Founder &amp; CEO of <a href="https://spacecorpstechnology.com" target="_blank" rel="noopener">SpaceCorps</a></strong>, a 3D MMO RPG
+      that runs in your browser.
     </p>
     <p class="subline">
       Background in machine learning, chemistry and physics. Published <a href="https://doi.org/10.1109/IVNC57695.2023.10188950" target="_blank" rel="noopener">first-author research</a>
       with <a href="https://home.cern/" target="_blank" rel="noopener">CERN</a> collaborators. Six years of shipping — from Fortran simulation code to Rust runtimes to .NET AI platforms.
     </p>
     <div class="cta">
-      <a class="btn primary" href="#projects">Recent work ↓</a>
-      <a class="btn" href="https://github.com/rorychatt" target="_blank" rel="noopener">GitHub →</a>
+      <a class="btn primary" href="https://github.com/rorychatt" target="_blank" rel="noopener">GitHub →</a>
       <a class="btn" href="https://www.linkedin.com/in/mikael-rinne/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="cv/Mikael-Rinne-CV.pdf">CV (PDF)</a>
       <a class="btn" href="mailto:mikael@spacecorpstechnology.com">Email</a>
+      <a class="btn" href="#projects">See the work</a>
     </div>
     <div class="stats" id="stats">
       <!-- BEGIN stats -->
@@ -169,7 +168,7 @@
       <div class="stat"><b data-to="15684">15,684</b><span>Commits in top projects</span></div>
       <div class="stat"><b data-to="164">164</b><span>Repositories touched</span></div>
       <div class="stat"><b data-to="697">697</b><span>Stars on shipped work</span></div>
-      <div class="stat"><b data-to="30">30</b><span>Projects featured</span></div>
+      <div class="stat"><b data-to="3">3</b><span>Years of history shown</span></div>
       <!-- END stats -->
     </div>
   </div>
@@ -180,108 +179,20 @@
 <section id="projects" aria-labelledby="h-projects">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="sec-num">01 / PROJECTS</span>
-      <h2 id="h-projects">Recent work</h2>
+      <span class="sec-num">01 / TOP PROJECTS</span>
+      <h2 id="h-projects">What I've actually been building</h2>
       <p class="sec-sub">
-        Six projects from <a href="https://github.com/SpaceCorps" target="_blank" rel="noopener">SpaceCorps</a>.
-        Each title links to the project on GitHub. Commit counts cover my work on each repository’s default branch.
+        Ranked by commit volume across three years of git history — public repos, private repos and
+        organisation work combined. Not a wishlist; this is where the commits went. Everything public
+        lives on <a href="https://github.com/rorychatt?tab=repositories" target="_blank" rel="noopener">my GitHub</a>,
+        and the org work under <a href="https://github.com/Ivy-Interactive" target="_blank" rel="noopener">Ivy-Interactive</a>
+        and <a href="https://github.com/SpaceCorps" target="_blank" rel="noopener">SpaceCorps</a>.
       </p>
     </div>
-    <div id="projects-grid">
+    <div class="proj-grid" id="projects-grid">
       <!-- BEGIN projects -->
-      <div class="proj-grid">
       <article class="proj reveal">
         <div class="proj-top"><span class="rank">01</span>
-        <h3><a href="https://github.com/SpaceCorps/obop" target="_blank" rel="noopener">obop</a></h3></div>
-        <div class="slug">SpaceCorps/obop</div>
-        <p class="desc">An open-source business platform where sales, inventory and accounting share one data model. Built with Rust and Vite+.</p>
-        <p class="role">I worked on how orders turn into invoices, how payments match bank records and which actions an AI agent can take without approval.</p>
-        <a class="project-action" href="https://obop.dev/" target="_blank" rel="noopener">Explore obop ↗</a>
-        <div class="proj-meta"><span class="pill commits">3,336 commits</span><span class="pill star">★ 4</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
-      </article>
-      <article class="proj reveal">
-        <div class="proj-top"><span class="rank">02</span>
-        <h3><a href="https://github.com/SpaceCorps/Space3d" target="_blank" rel="noopener">Space3d</a></h3></div>
-        <div class="slug">SpaceCorps/Space3d</div>
-        <p class="desc">The Rust game engine behind SpaceCorps 2027. It uses wgpu to render the same game on desktop, mobile and the web.</p>
-        <p class="role">I brought a C# sample game to Android, packaged the engine with the app and made CI play it on an emulator.</p>
-        <a class="project-action" href="https://space3d.dev/" target="_blank" rel="noopener">Engine docs and demos ↗</a>
-        <div class="proj-meta"><span class="pill commits">742 commits</span><span class="pill star">★ 2</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
-      </article>
-      <article class="proj reveal">
-        <div class="proj-top"><span class="rank">03</span>
-        <h3><a href="https://github.com/SpaceCorps/play" target="_blank" rel="noopener">SpaceCorps 2027</a></h3></div>
-        <div class="slug">SpaceCorps/play</div>
-        <p class="desc">A free multiplayer space game. Choose a corporation, customise your ship and join a clan to fight for a place on the leaderboard.</p>
-        <p class="role">I built the release pipeline and download site, from packaging desktop builds to publishing checksums and patch notes.</p>
-        <a class="project-action" href="https://play.spacecorps.tech/" target="_blank" rel="noopener">Play SpaceCorps 2027 ↗</a>
-        <div class="proj-meta"><span class="pill commits">249 commits</span><span class="pill star">★ 3</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
-      </article>
-      <article class="proj reveal">
-        <div class="proj-top"><span class="rank">04</span>
-        <h3><a href="https://github.com/SpaceCorps/storybook" target="_blank" rel="noopener">SpaceCorps Storybook</a></h3></div>
-        <div class="slug">SpaceCorps/storybook</div>
-        <p class="desc">A shared React design system for SpaceCorps products, with charts, diagrams, form controls and navigation components.</p>
-        <p class="role">I worked on keyboard and touch interactions, drawer animations and right-to-left layouts, with visual tests for component states.</p>
-        <a class="project-action" href="https://storybook.spacecorps.tech/" target="_blank" rel="noopener">Browse the components ↗</a>
-        <div class="proj-meta"><span class="pill commits">119 commits</span><span class="pill lang" style="--d:#3b82f6">TypeScript</span><span class="pill">2026</span></div>
-      </article>
-      <article class="proj reveal">
-        <div class="proj-top"><span class="rank">05</span>
-        <h3><a href="https://github.com/SpaceCorps/open-accounting-sweden" target="_blank" rel="noopener">Open Accounting Sweden</a></h3></div>
-        <div class="slug">SpaceCorps/open-accounting-sweden</div>
-        <p class="desc">Self-hosted bookkeeping for Swedish companies. The pre-alpha pairs a double-entry ledger with a receipt archive and SIE 4 export.</p>
-        <p class="role">I added credit invoices to the Rust CLI and built printable A4 invoices with Swedish and English layouts.</p>
-        <div class="proj-meta"><span class="pill commits">108 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
-      </article>
-      <article class="proj reveal">
-        <div class="proj-top"><span class="rank">06</span>
-        <h3><a href="https://github.com/SpaceCorps/mostactivedevs" target="_blank" rel="noopener">Most Active Devs</a></h3></div>
-        <div class="slug">SpaceCorps/mostactivedevs</div>
-        <p class="desc">A GitHub leaderboard by country and region. It shows total commits alongside estimates of human activity and features shipped.</p>
-        <p class="role">I built the site with our React components and added a way to request a review when the model flags commits as automated.</p>
-        <a class="project-action" href="https://mostactivedevs.com/" target="_blank" rel="noopener">View the rankings ↗</a>
-        <div class="proj-meta"><span class="pill commits">8 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
-      </article>
-      </div>
-      <details class="more-projects">
-        <summary>More projects (24)</summary>
-        <div class="proj-grid">
-      <article class="proj reveal">
-        <div class="proj-top"><span class="rank">07</span>
-        <h3><a href="https://github.com/SpaceCorps/RustTaskManager" target="_blank" rel="noopener">RustTaskManager</a></h3></div>
-        <div class="slug">SpaceCorps/RustTaskManager</div>
-        <p class="desc">A native task manager for Windows, macOS and Linux. Pick a moment in the last hour to see which processes were using CPU and memory.</p>
-        <p class="role">I built the desktop app and CLI, including process trees, per-core charts and a view that connects open ports to processes.</p>
-        <div class="proj-meta"><span class="pill commits">6 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
-      </article>
-      <article class="proj reveal">
-        <div class="proj-top"><span class="rank">08</span>
-        <h3><a href="https://github.com/SpaceCorps/Sliplane-Cli" target="_blank" rel="noopener">Sliplane CLI</a></h3></div>
-        <div class="slug">SpaceCorps/Sliplane-Cli</div>
-        <p class="desc">A Rust command-line client for deploying containers and managing PostgreSQL databases, S3 storage and servers on Sliplane.</p>
-        <p class="role">I added SSH tunnels, database queries and autoscaling controls, and tested the client against mock services and PostgreSQL.</p>
-        <a class="project-action" href="https://spacecorps.github.io/Sliplane-Cli/" target="_blank" rel="noopener">Read the CLI guide ↗</a>
-        <div class="proj-meta"><span class="pill commits">82 commits</span><span class="pill star">★ 1</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
-      </article>
-      <article class="proj reveal">
-        <div class="proj-top"><span class="rank">09</span>
-        <h3><a href="https://github.com/SpaceCorps/open-certify" target="_blank" rel="noopener">open-certify</a></h3></div>
-        <div class="slug">SpaceCorps/open-certify</div>
-        <p class="desc">A self-hosted Rust service for issuing signed Open Badges 3.0 credentials for courses and training programmes.</p>
-        <p class="role">I built the certificate issuer, public verification pages and a shortcut for adding credentials to LinkedIn.</p>
-        <div class="proj-meta"><span class="pill commits">7 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
-      </article>
-      <article class="proj reveal">
-        <div class="proj-top"><span class="rank">10</span>
-        <h3><a href="https://github.com/SpaceCorps/rux" target="_blank" rel="noopener">rux</a></h3></div>
-        <div class="slug">SpaceCorps/rux</div>
-        <p class="desc">A Rust toolchain manager that shares Cargo build output across Git worktrees and can clear the least recently used builds.</p>
-        <p class="role">I built the installer and shared build store, then exposed diagnostics to coding agents through JSON and MCP.</p>
-        <div class="proj-meta"><span class="pill commits">4 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
-      </article>
-      <article class="proj reveal">
-        <div class="proj-top"><span class="rank">11</span>
         <h3><a href="https://github.com/Ivy-Interactive/Ivy-Framework" target="_blank" rel="noopener">Ivy Framework</a></h3></div>
         <div class="slug">Ivy-Interactive/Ivy-Framework</div>
         <p class="desc">The ultimate framework for building internal tools with LLM code generation — front-end and back-end unified into a single C# codebase.</p>
@@ -289,7 +200,15 @@
         <div class="proj-meta"><span class="pill commits">3,586 commits</span><span class="pill star">★ 441</span><span class="pill lang" style="--d:#8b5cf6">C#</span><span class="pill">2025 – now</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">12</span>
+        <div class="proj-top"><span class="rank">02</span>
+        <h3><a href="https://github.com/SpaceCorps/obop" target="_blank" rel="noopener">obop</a></h3></div>
+        <div class="slug">SpaceCorps/obop</div>
+        <p class="desc">An open-source business platform where sales, inventory and accounting share one data model. Built with Rust and Vite+.</p>
+        <p class="role">I worked on how orders turn into invoices, how payments match bank records and which actions an AI agent can take without approval.</p>
+        <div class="proj-meta"><span class="pill commits">3,336 commits</span><span class="pill star">★ 4</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-top"><span class="rank">03</span>
         <h3><a href="https://github.com/Ivy-Interactive/Ivy-Tendril" target="_blank" rel="noopener">Ivy Tendril</a></h3></div>
         <div class="slug">Ivy-Interactive/Ivy-Tendril</div>
         <p class="desc">What replaces your IDE in an agentic era — a developer tool built for when agents write 99% of the code and your job is knowing what good looks like.</p>
@@ -297,7 +216,7 @@
         <div class="proj-meta"><span class="pill commits">2,128 commits</span><span class="pill star">★ 209</span><span class="pill lang" style="--d:#8b5cf6">C#</span><span class="pill">2026</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">13</span>
+        <div class="proj-top"><span class="rank">04</span>
         <h3><a href="https://github.com/Ivy-Interactive/Ivy-Tendril-V2" target="_blank" rel="noopener">Ivy Tendril V2</a></h3></div>
         <div class="slug">Ivy-Interactive/Ivy-Tendril-V2</div>
         <p class="desc">Work-in-progress upgrade of Tendril: a TypeScript and Rust monorepo of apps, packages, crates and promptwares. The repo is temporary and will be removed once the work lands in Ivy-Tendril.</p>
@@ -305,7 +224,15 @@
         <div class="proj-meta"><span class="pill commits">1,727 commits</span><span class="pill star">★ 1</span><span class="pill lang" style="--d:#3b82f6">TypeScript</span><span class="pill">2026</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">14</span>
+        <div class="proj-top"><span class="rank">05</span>
+        <h3><a href="https://github.com/SpaceCorps/Space3d" target="_blank" rel="noopener">Space3d</a></h3></div>
+        <div class="slug">SpaceCorps/Space3d</div>
+        <p class="desc">The Rust game engine behind SpaceCorps 2027. It uses wgpu to render the same game on desktop, mobile and the web.</p>
+        <p class="role">I brought a C# sample game to Android, packaged the engine with the app and made CI play it on an emulator.</p>
+        <div class="proj-meta"><span class="pill commits">742 commits</span><span class="pill star">★ 2</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-top"><span class="rank">06</span>
         <h3><a href="https://github.com/rorychatt/SpaceCorps2" target="_blank" rel="noopener">SpaceCorps 2</a></h3></div>
         <div class="slug">rorychatt/SpaceCorps2</div>
         <p class="desc">WebGL-based 3D MMO RPG that runs in the browser — client and server. The project that became a company.</p>
@@ -313,7 +240,7 @@
         <div class="proj-meta"><span class="pill commits">521 commits</span><span class="pill star">★ 1</span><span class="pill lang" style="--d:#3b82f6">TypeScript</span><span class="pill">2023 – 2024</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">15</span>
+        <div class="proj-top"><span class="rank">07</span>
         <h3><a href="https://github.com/SpaceCorps/SpaceCorps-Front" target="_blank" rel="noopener">SpaceCorps Front</a></h3></div>
         <div class="slug">SpaceCorps/SpaceCorps-Front</div>
         <p class="desc">The production front-end for SpaceCorps — three.js/WebGL rendering, real-time multiplayer state, and the full game client shell.</p>
@@ -321,7 +248,7 @@
         <div class="proj-meta"><span class="pill commits">462 commits</span><span class="pill star">★ 1</span><span class="pill lang" style="--d:#3b82f6">TypeScript</span><span class="pill">2024 – 2025</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">16</span>
+        <div class="proj-top"><span class="rank">08</span>
         <h3><a href="https://github.com/SpaceCorps/GrowthHack" target="_blank" rel="noopener">GrowthHack</a></h3></div>
         <div class="slug">SpaceCorps/GrowthHack</div>
         <p class="desc">Growth and distribution tooling built at SpaceCorps — 424 commits in three months.</p>
@@ -329,7 +256,7 @@
         <div class="proj-meta"><span class="pill commits">430 commits</span><span class="pill star">★ 1</span><span class="pill lang" style="--d:#3b82f6">TypeScript</span><span class="pill">2026</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">17</span>
+        <div class="proj-top"><span class="rank">09</span>
         <h3><a href="https://github.com/Ivy-Interactive/Rusty-Framework" target="_blank" rel="noopener">Rusty Framework</a></h3></div>
         <div class="slug">Ivy-Interactive/Rusty-Framework</div>
         <p class="desc">Build full-stack web applications in pure Rust — a direct port of Ivy-Framework to a systems language.</p>
@@ -337,7 +264,7 @@
         <div class="proj-meta"><span class="pill commits">396 commits</span><span class="pill star">★ 3</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">18</span>
+        <div class="proj-top"><span class="rank">10</span>
         <h3><a href="https://github.com/rorychatt/rustmc-server" target="_blank" rel="noopener">RustMC Server</a></h3></div>
         <div class="slug">rorychatt/rustmc-server</div>
         <p class="desc">A multi-threaded Minecraft server written in Rust with Paper plugin compatibility.</p>
@@ -345,7 +272,7 @@
         <div class="proj-meta"><span class="pill commits">385 commits</span><span class="pill star">★ 2</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">19</span>
+        <div class="proj-top"><span class="rank">11</span>
         <h3><a href="https://github.com/Ivy-Interactive/Ivy-Examples" target="_blank" rel="noopener">Ivy Examples</a></h3></div>
         <div class="slug">Ivy-Interactive/Ivy-Examples</div>
         <p class="desc">Community-created full-stack C# application demos built on Ivy-Framework.</p>
@@ -353,7 +280,7 @@
         <div class="proj-meta"><span class="pill commits">365 commits</span><span class="pill star">★ 12</span><span class="pill lang" style="--d:#8b5cf6">C#</span><span class="pill">2025 – 2026</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">20</span>
+        <div class="proj-top"><span class="rank">12</span>
         <h3><a href="https://github.com/rorychatt/Ivy-Command-Center" target="_blank" rel="noopener">Ivy Command Center</a></h3></div>
         <div class="slug">rorychatt/Ivy-Command-Center</div>
         <p class="desc">Permission-based access control for Ivy apps.</p>
@@ -361,7 +288,7 @@
         <div class="proj-meta"><span class="pill commits">316 commits</span><span class="pill lang" style="--d:#8b5cf6">C#</span><span class="pill">2026</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">21</span>
+        <div class="proj-top"><span class="rank">13</span>
         <h3><a href="https://github.com/DFlats/timup.pro" target="_blank" rel="noopener">timup.pro</a></h3></div>
         <div class="slug">DFlats/timup.pro</div>
         <p class="desc">Production .NET web platform shipped with a team during the SALT full-stack programme.</p>
@@ -369,7 +296,15 @@
         <div class="proj-meta"><span class="pill commits">259 commits</span><span class="pill star">★ 1</span><span class="pill lang" style="--d:#8b5cf6">C#</span><span class="pill">2024</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">22</span>
+        <div class="proj-top"><span class="rank">14</span>
+        <h3><a href="https://github.com/SpaceCorps/play" target="_blank" rel="noopener">SpaceCorps 2027</a></h3></div>
+        <div class="slug">SpaceCorps/play</div>
+        <p class="desc">A free multiplayer space game. Choose a corporation, customise your ship and join a clan to fight for a place on the leaderboard.</p>
+        <p class="role">I built the release pipeline and download site, from packaging desktop builds to publishing checksums and patch notes.</p>
+        <div class="proj-meta"><span class="pill commits">249 commits</span><span class="pill star">★ 3</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-top"><span class="rank">15</span>
         <h3><a href="https://github.com/rorychatt/KeepIn" target="_blank" rel="noopener">KeepIn</a></h3></div>
         <div class="slug">rorychatt/KeepIn</div>
         <p class="desc">Inventory, messaging and handling system for e-commerce businesses, with 3D storage visualisation.</p>
@@ -377,7 +312,7 @@
         <div class="proj-meta"><span class="pill commits">179 commits</span><span class="pill star">★ 1</span><span class="pill lang" style="--d:#8b5cf6">C#</span><span class="pill">2024</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">23</span>
+        <div class="proj-top"><span class="rank">16</span>
         <h3><a href="https://github.com/AndKyr/GETELEC" target="_blank" rel="noopener">GETELEC</a></h3></div>
         <div class="slug">AndKyr/GETELEC</div>
         <p class="desc">General Tool for Electron Emission Calculations — computing emission current and Nottingham-effect heat, used in collaboration with CERN.</p>
@@ -385,7 +320,39 @@
         <div class="proj-meta"><span class="pill commits">174 commits</span><span class="pill star">★ 9</span><span class="pill lang" style="--d:#ec4899">Fortran</span><span class="pill">2022 – 2023</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">24</span>
+        <div class="proj-top"><span class="rank">17</span>
+        <h3><a href="https://github.com/SpaceCorps/storybook" target="_blank" rel="noopener">SpaceCorps Storybook</a></h3></div>
+        <div class="slug">SpaceCorps/storybook</div>
+        <p class="desc">A shared React design system for SpaceCorps products, with charts, diagrams, form controls and navigation components.</p>
+        <p class="role">I worked on keyboard and touch interactions, drawer animations and right-to-left layouts, with visual tests for component states.</p>
+        <div class="proj-meta"><span class="pill commits">119 commits</span><span class="pill lang" style="--d:#3b82f6">TypeScript</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-top"><span class="rank">18</span>
+        <h3><a href="https://github.com/SpaceCorps/open-accounting-sweden" target="_blank" rel="noopener">Open Accounting Sweden</a></h3></div>
+        <div class="slug">SpaceCorps/open-accounting-sweden</div>
+        <p class="desc">Self-hosted bookkeeping for Swedish companies. The pre-alpha pairs a double-entry ledger with a receipt archive and SIE 4 export.</p>
+        <p class="role">I added credit invoices to the Rust CLI and built printable A4 invoices with Swedish and English layouts.</p>
+        <div class="proj-meta"><span class="pill commits">108 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-top"><span class="rank">19</span>
+        <h3><a href="https://github.com/SpaceCorps/Sliplane-Cli" target="_blank" rel="noopener">Sliplane CLI</a></h3></div>
+        <div class="slug">SpaceCorps/Sliplane-Cli</div>
+        <p class="desc">A Rust command-line client for deploying containers and managing PostgreSQL databases, S3 storage and servers on Sliplane.</p>
+        <p class="role">I added SSH tunnels, database queries and autoscaling controls, and tested the client against mock services and PostgreSQL.</p>
+        <div class="proj-meta"><span class="pill commits">82 commits</span><span class="pill star">★ 1</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-top"><span class="rank">20</span>
+        <h3><a href="https://github.com/SpaceCorps/open-android-models" target="_blank" rel="noopener">open-android-models</a></h3></div>
+        <div class="slug">SpaceCorps/open-android-models</div>
+        <p class="desc">The Android sibling on Gemini Nano via ML Kit&#x27;s GenAI Prompt API. Same concepts and same JSON-RPC protocol, so a game engine can inject either backend per platform.</p>
+        <p class="role">Gemini Nano has no native tool calling yet, so I built a validated step-envelope tool loop in Kotlin, plus a JNI entry point for native engines. Pre-release: tested on the JVM and against Apple&#x27;s model as a proxy, not yet on a Gemini Nano device.</p>
+        <div class="proj-meta"><span class="pill commits">36 commits</span><span class="pill lang" style="--d:#a97bff">Kotlin</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-top"><span class="rank">21</span>
         <h3><a href="https://github.com/SpaceCorps/open-apple-models" target="_blank" rel="noopener">open-apple-models</a></h3></div>
         <div class="slug">SpaceCorps/open-apple-models</div>
         <p class="desc">Real tool calling for Apple&#x27;s on-device Foundation Models: NPC dialogue, AI decisions and content generation for games on iOS, iPadOS, macOS and visionOS 27, with no API keys or server costs.</p>
@@ -393,12 +360,36 @@
         <div class="proj-meta"><span class="pill commits">30 commits</span><span class="pill star">★ 3</span><span class="pill lang" style="--d:#f05138">Swift</span><span class="pill">2026</span></div>
       </article>
       <article class="proj reveal">
+        <div class="proj-top"><span class="rank">22</span>
+        <h3><a href="https://github.com/SpaceCorps/open-apply" target="_blank" rel="noopener">open-apply</a></h3></div>
+        <div class="slug">SpaceCorps/open-apply</div>
+        <p class="desc">CLI for running a job search with an AI agent: finds postings in public feeds, prepares materials per job, records every application and tracks employer replies. YAML or JSON output, stable exit codes, SQLite, MIT.</p>
+        <p class="role">Designed and built with Claude Code: guardrails against low-quality mass applying (daily cap, per-company cooldown), prompt-injection-aware handling of job posts and emails, a Claude Code skill, and a Vite+ docs site. Pre-release: v0.1.0 with binaries for five platforms.</p>
+        <div class="proj-meta"><span class="pill commits">12 commits</span><span class="pill star">★ 1</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-top"><span class="rank">23</span>
+        <h3><a href="https://github.com/SpaceCorps/mostactivedevs" target="_blank" rel="noopener">Most Active Devs</a></h3></div>
+        <div class="slug">SpaceCorps/mostactivedevs</div>
+        <p class="desc">A GitHub leaderboard by country and region. It shows total commits alongside estimates of human activity and features shipped.</p>
+        <p class="role">I built the site with our React components and added a way to request a review when the model flags commits as automated.</p>
+        <div class="proj-meta"><span class="pill commits">8 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-top"><span class="rank">24</span>
+        <h3><a href="https://github.com/SpaceCorps/open-certify" target="_blank" rel="noopener">open-certify</a></h3></div>
+        <div class="slug">SpaceCorps/open-certify</div>
+        <p class="desc">A self-hosted Rust service for issuing signed Open Badges 3.0 credentials for courses and training programmes.</p>
+        <p class="role">I built the certificate issuer, public verification pages and a shortcut for adding credentials to LinkedIn.</p>
+        <div class="proj-meta"><span class="pill commits">7 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
         <div class="proj-top"><span class="rank">25</span>
-        <h3><a href="https://github.com/SpaceCorps/open-android-models" target="_blank" rel="noopener">open-android-models</a></h3></div>
-        <div class="slug">SpaceCorps/open-android-models</div>
-        <p class="desc">The Android sibling on Gemini Nano via ML Kit&#x27;s GenAI Prompt API. Same concepts and same JSON-RPC protocol, so a game engine can inject either backend per platform.</p>
-        <p class="role">Gemini Nano has no native tool calling yet, so I built a validated step-envelope tool loop in Kotlin, plus a JNI entry point for native engines. Pre-release: tested on the JVM and against Apple&#x27;s model as a proxy, not yet on a Gemini Nano device.</p>
-        <div class="proj-meta"><span class="pill commits">36 commits</span><span class="pill lang" style="--d:#a97bff">Kotlin</span><span class="pill">2026</span></div>
+        <h3><a href="https://github.com/SpaceCorps/RustTaskManager" target="_blank" rel="noopener">RustTaskManager</a></h3></div>
+        <div class="slug">SpaceCorps/RustTaskManager</div>
+        <p class="desc">A native task manager for Windows, macOS and Linux. Pick a moment in the last hour to see which processes were using CPU and memory.</p>
+        <p class="role">I built the desktop app and CLI, including process trees, per-core charts and a view that connects open ports to processes.</p>
+        <div class="proj-meta"><span class="pill commits">6 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
       </article>
       <article class="proj reveal">
         <div class="proj-top"><span class="rank">26</span>
@@ -410,14 +401,22 @@
       </article>
       <article class="proj reveal">
         <div class="proj-top"><span class="rank">27</span>
-        <h3><a href="https://github.com/SpaceCorps/open-browser" target="_blank" rel="noopener">open-browser</a></h3></div>
-        <div class="slug">SpaceCorps/open-browser</div>
-        <p class="desc">Agentic browser automation platform: Rust backend daemon, desktop app, and web UI that fans out open-agents to drive browser workflows. Every action is backed by a CLI command.</p>
-        <p class="role">Architected the multi-agent browser runner combining native Rust service infrastructure, Playwright session steering, and token-efficient DOM serialization.</p>
-        <div class="proj-meta"><span class="pill commits">3 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+        <h3><a href="https://github.com/SpaceCorps/Space3d-Molecular" target="_blank" rel="noopener">Space3d-Molecular</a></h3></div>
+        <div class="slug">SpaceCorps/Space3d-Molecular</div>
+        <p class="desc">Molecular dynamics and electron-emission physics on Space3d: public API documentation, input formats, and interactive 3D WebGPU molecule viewer (molviewer).</p>
+        <p class="role">Developed the public docs, data specs, and WebGPU renderer for quantum electron emission and molecular simulation.</p>
+        <div class="proj-meta"><span class="pill commits">5 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
       </article>
       <article class="proj reveal">
         <div class="proj-top"><span class="rank">28</span>
+        <h3><a href="https://github.com/SpaceCorps/rux" target="_blank" rel="noopener">rux</a></h3></div>
+        <div class="slug">SpaceCorps/rux</div>
+        <p class="desc">A Rust toolchain manager that shares Cargo build output across Git worktrees and can clear the least recently used builds.</p>
+        <p class="role">I built the installer and shared build store, then exposed diagnostics to coding agents through JSON and MCP.</p>
+        <div class="proj-meta"><span class="pill commits">4 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+      </article>
+      <article class="proj reveal">
+        <div class="proj-top"><span class="rank">29</span>
         <h3><a href="https://github.com/SpaceCorps/open-agents" target="_blank" rel="noopener">open-agents</a></h3></div>
         <div class="slug">SpaceCorps/open-agents</div>
         <p class="desc">CLI-first autonomous coding agent runner: dynamic LLM provider selection, multi-step tool execution, and self-learning project memory across development sessions.</p>
@@ -425,23 +424,13 @@
         <div class="proj-meta"><span class="pill commits">4 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
       </article>
       <article class="proj reveal">
-        <div class="proj-top"><span class="rank">29</span>
-        <h3><a href="https://github.com/SpaceCorps/open-apply" target="_blank" rel="noopener">open-apply</a></h3></div>
-        <div class="slug">SpaceCorps/open-apply</div>
-        <p class="desc">CLI for running a job search with an AI agent: finds postings in public feeds, prepares materials per job, records every application and tracks employer replies. YAML or JSON output, stable exit codes, SQLite, MIT.</p>
-        <p class="role">Designed and built with Claude Code: guardrails against low-quality mass applying (daily cap, per-company cooldown), prompt-injection-aware handling of job posts and emails, a Claude Code skill, and a Vite+ docs site. Pre-release: v0.1.0 with binaries for five platforms.</p>
-        <div class="proj-meta"><span class="pill commits">12 commits</span><span class="pill star">★ 1</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
-      </article>
-      <article class="proj reveal">
         <div class="proj-top"><span class="rank">30</span>
-        <h3><a href="https://github.com/SpaceCorps/Space3d-Molecular" target="_blank" rel="noopener">Space3d-Molecular</a></h3></div>
-        <div class="slug">SpaceCorps/Space3d-Molecular</div>
-        <p class="desc">Molecular dynamics and electron-emission physics on Space3d: public API documentation, input formats, and interactive 3D WebGPU molecule viewer (molviewer).</p>
-        <p class="role">Developed the public docs, data specs, and WebGPU renderer for quantum electron emission and molecular simulation.</p>
-        <div class="proj-meta"><span class="pill commits">5 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
+        <h3><a href="https://github.com/SpaceCorps/open-browser" target="_blank" rel="noopener">open-browser</a></h3></div>
+        <div class="slug">SpaceCorps/open-browser</div>
+        <p class="desc">Agentic browser automation platform: Rust backend daemon, desktop app, and web UI that fans out open-agents to drive browser workflows. Every action is backed by a CLI command.</p>
+        <p class="role">Architected the multi-agent browser runner combining native Rust service infrastructure, Playwright session steering, and token-efficient DOM serialization.</p>
+        <div class="proj-meta"><span class="pill commits">3 commits</span><span class="pill lang" style="--d:#f97316">Rust</span><span class="pill">2026</span></div>
       </article>
-      </div>
-      </details>
       <!-- END projects -->
     </div>
   </div>
@@ -451,7 +440,7 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="sec-num">02 / GIT ACTIVITY</span>
-      <h2 id="h-activity">GitHub activity since 2023</h2>
+      <h2 id="h-activity">Three years, day by day</h2>
       <p class="sec-sub">
         Every contribution from January 2023 to today, pulled from the
         <a href="https://docs.github.com/en/graphql/reference/objects#contributionscollection" target="_blank" rel="noopener">GitHub GraphQL API</a>
@@ -639,14 +628,13 @@
           <h3>Founder &amp; CEO / CTO</h3>
           <div class="org"><a href="https://spacecorpstechnology.com" target="_blank" rel="noopener">SpaceCorps Technology OÜ</a></div>
           <p>
-            I built the original <a href="https://github.com/rorychatt/SpaceCorps2" target="_blank" rel="noopener">WebGL prototype</a>
-            and recruited an international team of six designers and developers. Today
-            <a href="https://play.spacecorps.tech/" target="_blank" rel="noopener">SpaceCorps 2027</a>
-            runs on our Rust engine, <a href="https://space3d.dev/" target="_blank" rel="noopener">Space3d</a>.
+            Identified a gap in the market for a <strong><a href="https://github.com/rorychatt/SpaceCorps2" target="_blank" rel="noopener">3D MMO RPG open-source browser game</a></strong>,
+            and founded a company to build it.
           </p>
           <p>
-            I also work on <a href="https://obop.dev/" target="_blank" rel="noopener">obop</a>, our open-source business platform,
-            and the <a href="https://storybook.spacecorps.tech/" target="_blank" rel="noopener">React component library</a> we share across products.
+            Recruited and manage an international team of six — designers and full-stack developers.
+            Built the original WebGL prototype myself and still architect the rendering and networking
+            layers. <strong>Coming 2027.</strong>
           </p>
           <p>
             In 2026 I open-sourced our on-device game AI under MIT:
@@ -800,7 +788,7 @@
     <div class="sec-head reveal">
       <span class="sec-num">06 / TOOLKIT</span>
       <h2 id="h-skills">The stack</h2>
-      <p class="sec-sub">Highlighted tools appear in my recent projects.</p>
+      <p class="sec-sub">Highlighted items are what the last three years of commits actually ran on.</p>
     </div>
     <div class="skills">
       <div class="skill-group reveal">
@@ -930,8 +918,8 @@
       <a class="linkcard" href="https://github.com/Ivy-Interactive/Ivy-Framework" target="_blank" rel="noopener">
         <b>Ivy Framework</b><span>441★ — C# full-stack framework</span>
       </a>
-      <a class="linkcard" href="https://play.spacecorps.tech/" target="_blank" rel="noopener">
-        <b>SpaceCorps 2027</b><span>Play our space MMO</span>
+      <a class="linkcard" href="https://github.com/rorychatt/SpaceCorps2" target="_blank" rel="noopener">
+        <b>SpaceCorps 2</b><span>WebGL 3D MMO RPG in the browser</span>
       </a>
     </div>
   </div>
@@ -965,7 +953,7 @@
   </div>
 </footer>
 
-<script src="assets/data.js?v=640c9f0f65"></script>
-<script src="assets/app.js?v=b4d1d6f1a9"></script>
+<script src="assets/data.js?v=42c00f1308"></script>
+<script src="assets/app.js?v=792943f432"></script>
 </body>
 </html>

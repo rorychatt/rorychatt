@@ -2,24 +2,11 @@
 
 **1st Founding Engineer [@Ivy-Interactive](https://github.com/Ivy-Interactive)** · **Founder & CEO [@SpaceCorps](https://github.com/SpaceCorps)**
 
-I'm a full-stack and systems engineer from Estonia, based in Stockholm. At Ivy I work on tools for building apps in C#. At SpaceCorps I'm building a business platform and the Rust engine behind our space MMO.
+Full-stack and systems engineer from Estonia, based in Stockholm. Background in machine learning, chemistry, and computational physics - first author on an [IEEE IVNC 2023 paper](https://doi.org/10.1109/IVNC57695.2023.10188950) written in collaboration with CERN researchers. Over 50,000 GitHub contributions across systems programming, developer tooling, 3D graphics, and autonomous AI agents.
 
-My background is in machine learning, chemistry and computational physics. I'm the first author of an [IEEE IVNC paper](https://doi.org/10.1109/IVNC57695.2023.10188950) with CERN collaborators.
-
-**[CV (PDF)](https://rorychatt.github.io/rorychatt/cv/Mikael-Rinne-CV.pdf)** · **[Portfolio · 50,000+ GitHub contributions](https://rorychatt.github.io/rorychatt/)** · **[SpaceCorps Developer Hub](https://spacecorps.github.io)** · **[LinkedIn](https://www.linkedin.com/in/mikael-rinne/)** · **[IVNC 2023 Paper](https://doi.org/10.1109/IVNC57695.2023.10188950)**
+**[CV (PDF)](https://rorychatt.github.io/rorychatt/cv/Mikael-Rinne-CV.pdf)** · **[Portfolio & Contribution Heatmap](https://rorychatt.github.io/rorychatt/)** · **[SpaceCorps Developer Hub](https://spacecorps.github.io)** · **[LinkedIn](https://www.linkedin.com/in/mikael-rinne/)** · **[IVNC 2023 Paper](https://doi.org/10.1109/IVNC57695.2023.10188950)**
 
 ---
-
-## Recent work
-
-| Project | What I worked on |
-| --- | --- |
-| [**obop**](https://github.com/SpaceCorps/obop) · [Website](https://obop.dev/) | Connecting sales orders, invoices and bank payments in a Rust business platform, with approval rules for AI agents. |
-| [**Space3d**](https://github.com/SpaceCorps/Space3d) · [Engine](https://space3d.dev/) | Running a C# game on Android with our Rust engine and testing it on an emulator in CI. |
-| [**SpaceCorps 2027**](https://github.com/SpaceCorps/play) · [Play](https://play.spacecorps.tech/) | Packaging builds of our space MMO and publishing downloads, checksums and patch notes. |
-| [**SpaceCorps Storybook**](https://github.com/SpaceCorps/storybook) · [Components](https://storybook.spacecorps.tech/) | Shared React controls, mobile navigation, right-to-left layouts and visual regression tests. |
-| [**Open Accounting Sweden**](https://github.com/SpaceCorps/open-accounting-sweden) | Credit invoices from the CLI and printable invoices in Swedish and English for a self-hosted bookkeeping app in pre-alpha. |
-| [**Most Active Devs**](https://github.com/SpaceCorps/mostactivedevs) · [Rankings](https://mostactivedevs.com/) | Country rankings that show total GitHub commits alongside estimates of human activity and features shipped. |
 
 ### Core Technical Focus
 
@@ -39,7 +26,8 @@ Open-source real-time graphics, atomistic simulations, and virtual world engines
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | **[Space3d-Molecular](https://github.com/SpaceCorps/Space3d-Molecular)** | Rust, WGSL, Rayon | Molecular dynamics and electron-emission physics on Space3d: public API docs, input formats, and interactive 3D WebGPU viewer (`molviewer`). |
-| **[Space3d](https://github.com/SpaceCorps/Space3d)** | Rust, wgpu, winit | Cross-platform game engine for desktop, web, Android and iOS. Powers [SpaceCorps 2027](https://github.com/SpaceCorps/play). |
+| **[Space3d](https://github.com/SpaceCorps/Space3d)** | Rust, wgpu, winit | Cross-platform game engine for desktop, web, Android and iOS. |
+| **[SpaceCorps 2027 (Play)](https://github.com/SpaceCorps/play)** | Rust, wgpu, WebGPU | [Download the space MMO](https://play.spacecorps.tech/) for Windows, macOS or Linux. Includes release checksums and patch notes. |
 | **[SpaceCorps 2](https://github.com/rorychatt/SpaceCorps2)** / **[Front](https://github.com/SpaceCorps/SpaceCorps-Front)** | TypeScript, WebGL, three.js | Original WebGL 3D browser MMO RPG with real-time multiplayer network state synchronization and procedural world rendering. |
 | **[GETELEC](https://github.com/AndKyr/GETELEC)** | Fortran, Python, Web | General Tool for Electron Emission Calculations: computes emission currents and Nottingham-effect heating from metal/semiconductor surfaces. Developed with CERN collaborators; basis of first-author IEEE IVNC 2023 paper. |
 | **[rustmc-server](https://github.com/rorychatt/rustmc-server)** | Rust, Tokio | High-concurrency multi-threaded Minecraft server written in Rust with Paper plugin compatibility and custom binary packet codecs. |
