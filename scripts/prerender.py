@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
-"""Bake the portfolio into index.html as static markup.
+"""Bake the JS-rendered sections into index.html as static markup.
 
-Project cards are rendered here once. app.js adds animations and the heatmap
-and refreshes the stats and timeline from the same data.
+app.js still renders everything at runtime (it owns the animations and the
+heatmap), but agents and crawlers that do not execute JavaScript need the
+content in the initial HTML response. This writes the same markup app.js
+would produce into the container elements, between BEGIN/END marker comments
+so the next run can replace it cleanly.
+
+    python3 scripts/prerender.py
 
 It also fills the <!--f:key-->value<!--/f--> markers in index.html, README.md
 and cv/index.html from the `facts` block of data.js, and draws the 365-day
@@ -53,7 +58,7 @@ def stats_html(gh):
         (sum(p["commits"] for p in gh["projects"]), "Commits in top projects"),
         (gh["totals"]["repos"], "Repositories touched"),
         (sum(p["stars"] for p in gh["projects"]), "Stars on shipped work"),
-        (len(gh["projects"]), "Projects featured"),
+        (3, "Years of history shown"),
     ]
     return "\n".join(
         f'      <div class="stat"><b data-to="{n}">{n:,}</b><span>{e(label)}</span></div>'
@@ -64,9 +69,6 @@ def projects_html(gh):
     out = []
     for i, p in enumerate(gh["projects"], 1):
         stars = f'<span class="pill star">★ {p["stars"]}</span>' if p["stars"] else ""
-        action = (
-            f'        <a class="project-action" href="{e(p["site"])}" target="_blank" rel="noopener">'
-            f'{e(p["action"])} ↗</a>\n' if p.get("site") else "")
         out.append(
             f'      <article class="proj reveal">\n'
             f'        <div class="proj-top"><span class="rank">{i:02d}</span>\n'
@@ -74,25 +76,11 @@ def projects_html(gh):
             f'        <div class="slug">{e(p["full"])}</div>\n'
             f'        <p class="desc">{e(p["desc"])}</p>\n'
             f'        <p class="role">{e(p["role"])}</p>\n'
-            f'{action}'
             f'        <div class="proj-meta"><span class="pill commits">{p["commits"]:,} commits</span>'
             f'{stars}<span class="pill lang" style="--d:{lc(p["lang"])}">{e(p["lang"])}</span>'
             f'<span class="pill">{e(p["period"])}</span></div>\n'
             f'      </article>')
-    # Keep two desktop rows visible, with the full catalogue available without JS.
-    featured = 6
-
-    def grid(cards):
-        return '<div class="proj-grid">' + "\n" + "\n".join(cards) + "\n      </div>"
-
-    result = '      ' + grid(out[:featured])
-    if len(out) > featured:
-        result += (
-            '\n      <details class="more-projects">\n'
-            f'        <summary>More projects ({len(out) - featured})</summary>\n'
-            f'        {grid(out[featured:])}\n'
-            '      </details>')
-    return result
+    return "\n".join(out)
 
 
 def timeline_html(gh):
