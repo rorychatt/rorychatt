@@ -32,7 +32,7 @@
     [GH.projects.reduce(function (s, p) { return s + p.commits; }, 0), 'Commits in top projects'],
     [GH.totals.repos, 'Repositories touched'],
     [GH.projects.reduce(function (s, p) { return s + p.stars; }, 0), 'Stars on shipped work'],
-    [3, 'Years of history shown']
+    [GH.projects.length, 'Projects featured']
   ];
   var statsEl = document.getElementById('stats');
   // index.html ships these pre-rendered (scripts/prerender.py) so the page reads
@@ -57,27 +57,6 @@
     }
     requestAnimationFrame(step);
   }
-
-  /* ---------- top projects ---------- */
-  var grid = document.getElementById('projects-grid');
-  grid.textContent = '';
-  GH.projects.forEach(function (p, i) {
-    var c = el('article', 'proj reveal');
-    var stars = p.stars > 0 ? '<span class="pill star">★ ' + p.stars + '</span>' : '';
-    c.innerHTML =
-      '<div class="proj-top"><span class="rank">' + String(i + 1).padStart(2, '0') + '</span>' +
-      '<h3><a href="' + p.url + '" target="_blank" rel="noopener">' + esc(p.name) + '</a></h3></div>' +
-      '<div class="slug">' + esc(p.full) + '</div>' +
-      '<p class="desc">' + esc(p.desc) + '</p>' +
-      '<p class="role">' + esc(p.role) + '</p>' +
-      '<div class="proj-meta">' +
-        '<span class="pill commits">' + num(p.commits) + ' commits</span>' +
-        stars +
-        '<span class="pill lang" style="--d:' + lc(p.lang) + '">' + esc(p.lang) + '</span>' +
-        '<span class="pill">' + esc(p.period) + '</span>' +
-      '</div>';
-    grid.appendChild(c);
-  });
 
   /* ---------- contribution heatmap ---------- */
   var days = GH.days;

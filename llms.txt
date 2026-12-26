@@ -13,8 +13,8 @@ Contact: mikael@spacecorpstechnology.com
 - **Current role:** 1st Founding Engineer at Ivy (2025 – now, Stockholm). Owns the codebase,
   product engineering, AI modelling and project planning; leads the development team.
   Ivy is raising a $5M seed round.
-- **Company founded:** SpaceCorps Technology OÜ (2023 – now). Open-source 3D MMO RPG that runs
-  in the browser; team of six; coming 2027.
+- **Company founded:** SpaceCorps Technology OÜ (2023 – now). Builds the Space3d game
+  engine, SpaceCorps 2027, obop and open-source developer tools.
 - **Previous:** Solutions Architect / Senior Full-stack Engineer at Scania (2024–2025);
   Full-stack Software Engineer at Nixor EE AS (2023–2024); Full-stack Software Engineer &
   Researcher at University of Tartu Institute of Technology (2022–2023); private tutor in
@@ -51,14 +51,26 @@ Contact: mikael@spacecorpstechnology.com
 
 - [CV, two pages (PDF)](https://rorychatt.github.io/rorychatt/cv/Mikael-Rinne-CV.pdf): the
   concise CV. HTML version: https://rorychatt.github.io/rorychatt/cv/
-- [Portfolio (single page)](https://rorychatt.github.io/rorychatt/): full CV, ranked projects,
-  three-year contribution heatmap, reverse-chronological repository timeline, experience,
-  education and toolkit. Content is server-served static HTML; the project, heatmap and
-  timeline sections are rendered client-side from `assets/data.js`.
+- [Portfolio (single page)](https://rorychatt.github.io/rorychatt/): recent and earlier projects,
+  contribution heatmap, repository timeline, experience, education and toolkit. Project cards
+  are rendered at build time from GitHub data and the curated descriptions in scripts/projects.json.
 - [Source repository](https://github.com/rorychatt/rorychatt): the site itself, plus
   `scripts/build-data.py`, which regenerates the git data from the GitHub GraphQL API.
 
-## Notable projects
+## Recent projects
+
+- [obop](https://github.com/SpaceCorps/obop) (Rust) — An open-source business platform where sales, inventory and accounting share one data model. Built with Rust and Vite+.
+- [Space3d](https://github.com/SpaceCorps/Space3d) (Rust) — The Rust game engine behind SpaceCorps 2027. It uses wgpu to render the same game on desktop, mobile and the web.
+- [SpaceCorps 2027](https://github.com/SpaceCorps/play) (Rust) — A free multiplayer space game. Choose a corporation, customise your ship and join a clan to fight for a place on the leaderboard.
+- [SpaceCorps Storybook](https://github.com/SpaceCorps/storybook) (TypeScript) — A shared React design system for SpaceCorps products, with charts, diagrams, form controls and navigation components.
+- [Open Accounting Sweden](https://github.com/SpaceCorps/open-accounting-sweden) (Rust) — Self-hosted bookkeeping for Swedish companies. The pre-alpha pairs a double-entry ledger with a receipt archive and SIE 4 export.
+- [Most Active Devs](https://github.com/SpaceCorps/mostactivedevs) (Rust) — A GitHub leaderboard by country and region. It shows total commits alongside estimates of human activity and features shipped.
+- [RustTaskManager](https://github.com/SpaceCorps/RustTaskManager) (Rust) — A native task manager for Windows, macOS and Linux. Pick a moment in the last hour to see which processes were using CPU and memory.
+- [Sliplane CLI](https://github.com/SpaceCorps/Sliplane-Cli) (Rust) — A Rust command-line client for deploying containers and managing PostgreSQL databases, S3 storage and servers on Sliplane.
+- [open-certify](https://github.com/SpaceCorps/open-certify) (Rust) — A self-hosted Rust service for issuing signed Open Badges 3.0 credentials for courses and training programmes.
+- [rux](https://github.com/SpaceCorps/rux) (Rust) — A Rust toolchain manager that shares Cargo build output across Git worktrees and can clear the least recently used builds.
+
+## Other notable projects
 
 - [Ivy Framework](https://github.com/Ivy-Interactive/Ivy-Framework) (C#, 441★): framework for
   building internal tools with LLM code generation; front-end and back-end in one C# codebase.

@@ -1,5 +1,117 @@
 [
   {
+    "full": "SpaceCorps/obop",
+    "name": "obop",
+    "lang": "Rust",
+    "desc": "An open-source business platform where sales, inventory and accounting share one data model. Built with Rust and Vite+.",
+    "role": "I worked on how orders turn into invoices, how payments match bank records and which actions an AI agent can take without approval.",
+    "url": "https://github.com/SpaceCorps/obop",
+    "stars": 4,
+    "period": "2026",
+    "site": "https://obop.dev/",
+    "action": "Explore obop"
+  },
+  {
+    "full": "SpaceCorps/Space3d",
+    "name": "Space3d",
+    "lang": "Rust",
+    "desc": "The Rust game engine behind SpaceCorps 2027. It uses wgpu to render the same game on desktop, mobile and the web.",
+    "role": "I brought a C# sample game to Android, packaged the engine with the app and made CI play it on an emulator.",
+    "url": "https://github.com/SpaceCorps/Space3d",
+    "stars": 2,
+    "period": "2026",
+    "site": "https://space3d.dev/",
+    "action": "Engine docs and demos"
+  },
+  {
+    "full": "SpaceCorps/play",
+    "name": "SpaceCorps 2027",
+    "lang": "Rust",
+    "desc": "A free multiplayer space game. Choose a corporation, customise your ship and join a clan to fight for a place on the leaderboard.",
+    "role": "I built the release pipeline and download site, from packaging desktop builds to publishing checksums and patch notes.",
+    "url": "https://github.com/SpaceCorps/play",
+    "stars": 3,
+    "period": "2026",
+    "site": "https://play.spacecorps.tech/",
+    "action": "Play SpaceCorps 2027"
+  },
+  {
+    "full": "SpaceCorps/storybook",
+    "name": "SpaceCorps Storybook",
+    "lang": "TypeScript",
+    "desc": "A shared React design system for SpaceCorps products, with charts, diagrams, form controls and navigation components.",
+    "role": "I worked on keyboard and touch interactions, drawer animations and right-to-left layouts, with visual tests for component states.",
+    "url": "https://github.com/SpaceCorps/storybook",
+    "stars": 0,
+    "period": "2026",
+    "site": "https://storybook.spacecorps.tech/",
+    "action": "Browse the components"
+  },
+  {
+    "full": "SpaceCorps/open-accounting-sweden",
+    "name": "Open Accounting Sweden",
+    "lang": "Rust",
+    "desc": "Self-hosted bookkeeping for Swedish companies. The pre-alpha pairs a double-entry ledger with a receipt archive and SIE 4 export.",
+    "role": "I added credit invoices to the Rust CLI and built printable A4 invoices with Swedish and English layouts.",
+    "url": "https://github.com/SpaceCorps/open-accounting-sweden",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/mostactivedevs",
+    "name": "Most Active Devs",
+    "lang": "Rust",
+    "desc": "A GitHub leaderboard by country and region. It shows total commits alongside estimates of human activity and features shipped.",
+    "role": "I built the site with our React components and added a way to request a review when the model flags commits as automated.",
+    "url": "https://github.com/SpaceCorps/mostactivedevs",
+    "stars": 0,
+    "period": "2026",
+    "site": "https://mostactivedevs.com/",
+    "action": "View the rankings"
+  },
+  {
+    "full": "SpaceCorps/RustTaskManager",
+    "name": "RustTaskManager",
+    "lang": "Rust",
+    "desc": "A native task manager for Windows, macOS and Linux. Pick a moment in the last hour to see which processes were using CPU and memory.",
+    "role": "I built the desktop app and CLI, including process trees, per-core charts and a view that connects open ports to processes.",
+    "url": "https://github.com/SpaceCorps/RustTaskManager",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/Sliplane-Cli",
+    "name": "Sliplane CLI",
+    "lang": "Rust",
+    "desc": "A Rust command-line client for deploying containers and managing PostgreSQL databases, S3 storage and servers on Sliplane.",
+    "role": "I added SSH tunnels, database queries and autoscaling controls, and tested the client against mock services and PostgreSQL.",
+    "url": "https://github.com/SpaceCorps/Sliplane-Cli",
+    "stars": 1,
+    "period": "2026",
+    "site": "https://spacecorps.github.io/Sliplane-Cli/",
+    "action": "Read the CLI guide"
+  },
+  {
+    "full": "SpaceCorps/open-certify",
+    "name": "open-certify",
+    "lang": "Rust",
+    "desc": "A self-hosted Rust service for issuing signed Open Badges 3.0 credentials for courses and training programmes.",
+    "role": "I built the certificate issuer, public verification pages and a shortcut for adding credentials to LinkedIn.",
+    "url": "https://github.com/SpaceCorps/open-certify",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
+    "full": "SpaceCorps/rux",
+    "name": "rux",
+    "lang": "Rust",
+    "desc": "A Rust toolchain manager that shares Cargo build output across Git worktrees and can clear the least recently used builds.",
+    "role": "I built the installer and shared build store, then exposed diagnostics to coding agents through JSON and MCP.",
+    "url": "https://github.com/SpaceCorps/rux",
+    "stars": 0,
+    "period": "2026"
+  },
+  {
     "full": "Ivy-Interactive/Ivy-Framework",
     "name": "Ivy Framework",
     "lang": "C#",
@@ -196,16 +308,6 @@
     "desc": "Molecular dynamics and electron-emission physics on Space3d: public API documentation, input formats, and interactive 3D WebGPU molecule viewer (molviewer).",
     "role": "Developed the public docs, data specs, and WebGPU renderer for quantum electron emission and molecular simulation.",
     "url": "https://github.com/SpaceCorps/Space3d-Molecular",
-    "stars": 0,
-    "period": "2026"
-  },
-  {
-    "full": "SpaceCorps/play",
-    "name": "SpaceCorps 2027 (Play)",
-    "lang": "Rust",
-    "desc": "Cross-platform client distribution and download portal for SpaceCorps 2027 (space MMO RPG) across macOS (.dmg), Windows (.zip), and Linux (.AppImage/.tar.gz).",
-    "role": "Automated packaging pipeline, headless verification smoke tests, and release distribution on GitHub Pages and Sliplane.",
-    "url": "https://github.com/SpaceCorps/play",
     "stars": 0,
     "period": "2026"
   }
