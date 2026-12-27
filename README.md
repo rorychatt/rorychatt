@@ -148,7 +148,7 @@ Developer tools, frameworks and compilers I worked on as Ivy’s first founding 
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
-| **[Ivy-Framework](https://github.com/Ivy-Interactive/Ivy-Framework)** (<!--f:fw_stars-->441<!--/f--> stars) | C#, .NET 10, Roslyn, TypeScript | Full-stack framework for building internal web tools with LLM code generation. Unifies front-end and back-end in a single C# codebase with instant hot-reload. I helped design the core architecture. |
+| **[Ivy-Framework](https://github.com/Ivy-Interactive/Ivy-Framework)** (<!--f:fw_stars-->440<!--/f--> stars) | C#, .NET 10, Roslyn, TypeScript | Full-stack framework for building internal web tools with LLM code generation. Unifies front-end and back-end in a single C# codebase with instant hot-reload. I helped design the core architecture. |
 | **[Ivy-Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril)** (<!--f:te_stars-->209<!--/f--> stars) | C#, .NET 10, Agent Runtimes | I led development of this environment for running and reviewing coding agents. I contributed <!--f:te_commits_me-->2,128<!--/f--> commits and <!--f:te_prs-->652<!--/f--> pull requests. |
 | **[Ivy Tendril V2](https://github.com/Ivy-Interactive/Ivy-Tendril-V2)** | TypeScript, Rust | I led the rewrite of Tendril across the desktop apps, shared packages and native code. |
 | **[Rusty-Framework](https://github.com/Ivy-Interactive/Rusty-Framework)** | Rust, axum, WASM | Full-stack web application framework in pure Rust: porting Ivy's single-language unified architecture to systems programming. |
