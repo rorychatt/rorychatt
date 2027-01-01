@@ -4,7 +4,7 @@
 
 I'm a full-stack and systems engineer from Estonia, based in Stockholm. My background is in computational physics and machine learning. I'm the first author of an [IEEE paper](https://doi.org/10.1109/IVNC57695.2023.10188950) with CERN collaborators.
 
-I've made 59,000+ GitHub contributions since 2023 and contributed on **<!--f:active_days-->319<!--/f--> of the past 365 days**.
+I've made 60,000+ GitHub contributions since 2023 and contributed on **<!--f:active_days-->319<!--/f--> of the past 365 days**.
 
 **[CV (PDF)](https://rorychatt.github.io/rorychatt/cv/Mikael-Rinne-CV.pdf)** · **[Portfolio & Contribution Heatmap](https://rorychatt.github.io/rorychatt/)** · **[SpaceCorps Technology AB](https://spacecorps.tech/)** · **[LinkedIn](https://www.linkedin.com/in/mikael-rinne/)** · **[IVNC 2023 Paper](https://doi.org/10.1109/IVNC57695.2023.10188950)**
 
